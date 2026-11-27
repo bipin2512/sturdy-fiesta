@@ -1,8 +1,22 @@
-# Instagram publisher
-Prefer a private repository. This repository is currently public; do not commit private media or credentials. Use a professional account and Meta Instagram Login with instagram_business_basic and instagram_business_content_publish permissions. Set Actions secrets IG_USER_ID and IG_ACCESS_TOKEN and Actions variable IG_API_VERSION to the supported API version (including v prefix) in this repository. 
+# Bisastickverse Instagram automation
 
-Add your own media with public HTTPS direct URLs to queue.json:
-```json
-[{"id":"photo-001","type":"photo","url":"https://example.com/photo.jpg","caption":"New photo"},{"id":"reel-001","type":"reel","url":"https://example.com/video.mp4","caption":"New reel"}]
-```
-Replace sample URLs; use unique IDs and media you have permission to publish. Queue contents and state are visible in public repositories. Run Actions > Instagram publishing > Run workflow with publish unchecked first. Dry run only checks queue selection; it does not validate credentials. Set Actions variable ENABLE_PUBLISHING to true when ready, then run manually with publish checked. Scheduled runs are 12:15 and 19:15 Dubai time, subject to GitHub delays. Empty queue does nothing. Renew tokens before expiry. If state.json has pending_publish, reconcile against Instagram before changing it; do not blindly retry. Workflow commits must be allowed on the default branch. Disable ENABLE_PUBLISHING to stop new posts. No original media generation or unsolicited engagement is included.
+This project generates original 18-second silent stickman finance Reels (1080x1920 H.264) from 20 unique topics in reel_topics.json, including captions and hashtags. The existing workflow also checks Federal Reserve monetary releases for fresh financial news graphics. It skips stale or already used content.
+
+## Schedule
+12:15 PM Dubai: financial news if eligible.
+7:15 PM Dubai: one unpublished Reel, in series order. Stops after 20 unique episodes. GitHub schedules may be delayed.
+
+## Setup
+In this repository's Actions secrets set IG_USER_ID and IG_ACCESS_TOKEN, using Meta Instagram Login with instagram_business_basic and instagram_business_content_publish permissions. Set Actions variable IG_API_VERSION to the supported version including v prefix. Use Actions > Bisastickverse Instagram publishing > Run workflow, kind reel, publish unchecked to render a preview artifact. Preview is not a credential test. Set ENABLE_PUBLISHING to true only once ready and select publish for a live manual test. Scheduled runs then publish automatically. Tokens must be renewed as needed. The default branch must allow workflow commits.
+
+The current public repository serves generated media at public raw GitHub URLs; do not commit confidential content or credentials. A private repository requires separate public media hosting. Do not change visibility without adapting the media URL. The state ledger records pending_publish before publishing to reduce duplicate risks. Reconcile uncertain pending items manually before retrying. Disable ENABLE_PUBLISHING to stop live posting.
+
+## Files
+- reel_topics.json: 20 scripts
+- generate.py: graphics and video generator
+- bot.py: Instagram publishing
+- queue.json: content queue
+- state.json: publishing ledger
+- ../.github/workflows/instagram-publish.yml: scheduled workflow
+
+Educational content, no promised investment returns. No unsolicited engagement. No music or external footage. Live publishing requires valid credentials and media URL accessibility.
