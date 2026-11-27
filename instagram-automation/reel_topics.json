@@ -1,0 +1,58 @@
+[
+  {
+    "id": "lesson-00",
+    "title": "Payday vs. bills",
+    "hook": "Salary arrives. Bills are already waiting.",
+    "lesson": "List essentials and savings before spending.",
+    "cta": "What is your first payday expense?"
+  },
+  {
+    "id": "lesson-01",
+    "title": "Emergency savings",
+    "hook": "The stickman gets an unexpected repair bill.",
+    "lesson": "A separate cash buffer helps cover surprises.",
+    "cta": "What unexpected cost caught you off guard?"
+  },
+  {
+    "id": "lesson-02",
+    "title": "Inflation explained",
+    "hook": "Same 100 AED. Smaller shopping basket.",
+    "lesson": "Inflation is a rise in the general price level.",
+    "cta": "Which everyday price have you noticed changing?"
+  },
+  {
+    "id": "lesson-03",
+    "title": "Compound interest",
+    "hook": "A tiny snowball rolls downhill.",
+    "lesson": "Reinvested interest can earn interest too. Returns are not guaranteed.",
+    "cta": "Save this for your next money lesson."
+  },
+  {
+    "id": "lesson-04",
+    "title": "Diversification",
+    "hook": "One basket. One very nervous stickman.",
+    "lesson": "Spreading exposure can reduce concentration risk, not eliminate losses.",
+    "cta": "Would you put every egg in one basket?"
+  },
+  {
+    "id": "lesson-05",
+    "title": "Needs vs. wants",
+    "hook": "The shopping cart has big dreams.",
+    "lesson": "Separate essentials from optional purchases.",
+    "cta": "What is your funniest impulse purchase?"
+  },
+  {
+    "id": "lesson-06",
+    "title": "Debt and interest",
+    "hook": "The price tag is not the final cost.",
+    "lesson": "Compare interest, fees and total repayment.",
+    "cta": "Check the total cost before borrowing."
+  },
+  {
+    "id": "lesson-07",
+    "title": "Investment risk and reward",
+    "hook": "Stickman wants big returns with zero risk.",
+    "lesson": "Higher potential returns can come with greater risk. Losses are possible.",
+    "cta": "Follow for more money concepts."
+  }
+]
