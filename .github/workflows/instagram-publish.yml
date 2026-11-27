@@ -37,12 +37,20 @@ jobs:
       - run: |
           git config user.name 'instagram-bot'
           git config user.email 'instagram-bot@users.noreply.github.com'
+          if [ "$DRY_RUN" = false ]; then python verify.py; fi
           python generate.py "$KIND"
           python bot.py "$KIND"
         env:
           KIND: ${{ inputs.kind || (github.event.schedule == '15 8 * * *' && 'photo' || 'reel') }}
           DRY_RUN: ${{ (vars.ENABLE_PUBLISHING == 'true' && (github.event_name == 'schedule' || inputs.publish)) && 'false' || 'true' }}
           GITHUB_REPOSITORY: ${{ github.repository }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_API_VERSION: ${{ vars.IG_API_VERSION }}
+      - name: Verify Instagram account on manual preview
+        if: github.event_name == 'workflow_dispatch' && !inputs.publish
+        run: python verify.py
+        env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_API_VERSION: ${{ vars.IG_API_VERSION }}
