@@ -69,28 +69,20 @@ if kind=="photo":
     frame("FINANCE UPDATE",title,"Federal Reserve | "+date.strftime("%d %b %Y"),h=1350).save(path,quality=92)
     caption=f"Federal Reserve monetary policy update ({date:%d %b %Y}): {title}\nOfficial release: {link}\nFor information only. #Bisastickverse #FinancialNews #FederalReserve"
 else:
-    lessons=[
-      ("Payday vs. bills","Salary arrives. Rent, groceries and bills enter the chat.","Budget before the spending begins."),
-      ("The emergency fund","Unexpected expenses do not send calendar invites.","A cash buffer can make surprises easier to manage."),
-      ("Inflation explained","Same money. Smaller shopping basket.","Inflation means prices rise on average over time."),
-      ("Compound interest","Interest can earn interest of its own.","Time and compounding can change the outcome."),
-      ("Diversification","One basket. One very nervous stickman.","Spreading exposure may reduce concentration risk."),
-      ("Needs vs. wants","The shopping cart has big dreams.","Pause to separate essentials from extras."),
-      ("Debt and interest","The price tag is not always the final cost.","Compare total borrowing costs, not just monthly payments."),
-      ("Risk and reward","The stickman wants certainty. Markets disagree.","Returns are uncertain; higher potential returns can involve higher risk.")
-    ]
-    choices=[(i,t) for i,t in enumerate(lessons) if "lesson-%02d"%i not in ledger and not any(x["id"]=="lesson-%02d"%i for x in items)]
+    lessons=json.loads(Path("reel_topics.json").read_text())
+    choices=[t for t in lessons if t["id"] not in ledger and not any(x["id"]==t["id"] for x in items)]
     if not choices:
         print("Original lesson library exhausted; skipping repeats."); sys.exit(0)
-    i,(title,body,tip)=choices[0]
-    key="lesson-%02d"%i; path=out/(key+".mp4")
+    t=choices[0]
+    key=t["id"]; title=t["title"]; body=t["hook"]; tip=t["lesson"]; cta=t["cta"]
+    path=out/(key+".mp4")
     proc=subprocess.Popen(["ffmpeg","-loglevel","error","-y","-f","rawvideo","-pix_fmt","rgb24","-s","1080x1920","-r","24","-i","-","-c:v","libx264","-pix_fmt","yuv420p","-movflags","+faststart","-crf","24",str(path)],stdin=subprocess.PIPE)
-    for n in range(288):
-        im=frame(title,body if n<144 else tip,"Money explained | @bisastickverse",phase=n)
+    for n in range(432):
+        im=frame(title,body if n<120 else (tip if n<336 else cta),"Money explained | @bisastickverse",phase=n)
         proc.stdin.write(im.tobytes())
     proc.stdin.close()
     if proc.wait()!=0: raise RuntimeError("Video render failed")
-    caption=f"{title}: {body} {tip} Educational content. #Bisastickverse #Stickman #FinancialLiteracy #Reels"
+    caption=f"{title}: {body} {tip} {cta} Educational content, not investment advice. #Bisastickverse #Stickman #FinancialLiteracy #Reels"
 (out/(key+".txt")).write_text(caption)
 if not live:
     print("Preview created:",path); sys.exit(0)
