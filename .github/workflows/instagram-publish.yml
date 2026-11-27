@@ -1,4 +1,4 @@
-name: Bisastickverse Instagram publishing
+name: Bisastickverse Instagram publishing - 20 Reel series
 on:
   schedule:
     - cron: '15 8 * * *'
@@ -32,6 +32,8 @@ jobs:
           pip install -r requirements.txt Pillow
           sudo apt-get update -qq
           sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - name: Validate 20 unique Reel topics
+        run: python -c "import json; t=json.load(open('reel_topics.json')); assert len(t)==20 and len({x['id'] for x in t})==20; assert all(all(x.get(k) for k in ('id','title','hook','lesson','cta')) for x in t)"
       - run: |
           git config user.name 'instagram-bot'
           git config user.email 'instagram-bot@users.noreply.github.com'
