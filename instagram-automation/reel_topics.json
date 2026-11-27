@@ -54,5 +54,89 @@
     "hook": "Stickman wants big returns with zero risk.",
     "lesson": "Higher potential returns can come with greater risk. Losses are possible.",
     "cta": "Follow for more money concepts."
+  },
+  {
+    "id": "lesson-08",
+    "title": "The subscription trap",
+    "hook": "Tiny monthly charges form a giant monster.",
+    "lesson": "Review recurring payments and cancel unused services.",
+    "cta": "How many subscriptions do you have?"
+  },
+  {
+    "id": "lesson-09",
+    "title": "The 24-hour rule",
+    "hook": "Stickman sees a shiny new gadget.",
+    "lesson": "Waiting before optional purchases can curb impulse spending.",
+    "cta": "Would you still want it tomorrow?"
+  },
+  {
+    "id": "lesson-10",
+    "title": "Credit card minimum payments",
+    "hook": "The minimum payment looks tiny. The debt does not.",
+    "lesson": "Paying only the minimum can extend repayment and increase interest costs.",
+    "cta": "Read your card statement."
+  },
+  {
+    "id": "lesson-11",
+    "title": "Money transfer fees",
+    "hook": "Stickman sends money home. Fees take a bite.",
+    "lesson": "Compare the total fee and exchange rate before transferring.",
+    "cta": "Check what the recipient actually receives."
+  },
+  {
+    "id": "lesson-12",
+    "title": "Gold is not risk-free",
+    "hook": "Stickman hugs a gold bar as prices swing.",
+    "lesson": "Gold prices can fall as well as rise; it pays no interest.",
+    "cta": "Know the risks behind the shine."
+  },
+  {
+    "id": "lesson-13",
+    "title": "ETF explained",
+    "hook": "One ticket opens a basket of investments.",
+    "lesson": "An ETF holds assets and trades on an exchange. Its value can fall.",
+    "cta": "Follow for more investing basics."
+  },
+  {
+    "id": "lesson-14",
+    "title": "Market panic",
+    "hook": "The market drops. Stickman runs in circles.",
+    "lesson": "Short-term volatility is normal. Avoid decisions based only on panic.",
+    "cta": "Remember your time horizon."
+  },
+  {
+    "id": "lesson-15",
+    "title": "Scam alert",
+    "hook": "A stranger promises guaranteed huge profits.",
+    "lesson": "High guaranteed returns and pressure tactics are warning signs.",
+    "cta": "Verify the firm before sending money."
+  },
+  {
+    "id": "lesson-16",
+    "title": "Currency exchange",
+    "hook": "Stickman counts dirhams and rupees.",
+    "lesson": "Exchange rates affect how much money you receive abroad.",
+    "cta": "Compare the final conversion amount."
+  },
+  {
+    "id": "lesson-17",
+    "title": "Lifestyle inflation",
+    "hook": "Salary rises. So does the shopping cart.",
+    "lesson": "Higher income does not automatically mean higher savings.",
+    "cta": "Track spending as income changes."
+  },
+  {
+    "id": "lesson-18",
+    "title": "Financial news vs. noise",
+    "hook": "Stickman sees ten dramatic market headlines.",
+    "lesson": "Check dates, original sources and context before reacting.",
+    "cta": "Read beyond the headline."
+  },
+  {
+    "id": "lesson-19",
+    "title": "Your money checkup",
+    "hook": "Stickman opens a notebook instead of a shopping app.",
+    "lesson": "Review spending, savings and debts regularly.",
+    "cta": "Make time for a monthly money checkup."
   }
 ]
