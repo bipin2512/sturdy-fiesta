@@ -1,14 +1,13 @@
-name: Bisastickverse Instagram publishing - 20 Reel series
+name: Bisastickverse - Financial news only
 on:
   schedule:
     - cron: '15 8 * * *'
-    - cron: '15 15 * * *'
   workflow_dispatch:
     inputs:
       kind:
         type: choice
-        options: [photo, reel]
-        default: reel
+        options: [photo]
+        default: photo
       publish:
         type: boolean
         default: false
@@ -32,8 +31,6 @@ jobs:
           pip install -r requirements.txt Pillow
           sudo apt-get update -qq
           sudo apt-get install -y ffmpeg fonts-dejavu-core
-      - name: Validate 20 unique Reel topics
-        run: python -c "import json; t=json.load(open('reel_topics.json')); assert len(t)==20 and len({x['id'] for x in t})==20; assert all(all(x.get(k) for k in ('id','title','hook','lesson','cta')) for x in t)"
       - run: |
           git config user.name 'instagram-bot'
           git config user.email 'instagram-bot@users.noreply.github.com'
@@ -41,7 +38,7 @@ jobs:
           python generate.py "$KIND"
           python bot.py "$KIND"
         env:
-          KIND: ${{ inputs.kind || (github.event.schedule == '15 8 * * *' && 'photo' || 'reel') }}
+          KIND: photo
           DRY_RUN: ${{ (vars.ENABLE_PUBLISHING == 'true' && (github.event_name == 'schedule' || inputs.publish)) && 'false' || 'true' }}
           GITHUB_REPOSITORY: ${{ github.repository }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
