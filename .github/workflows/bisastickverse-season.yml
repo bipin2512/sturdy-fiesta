@@ -1,0 +1,57 @@
+name: Bisastickverse - 30 day season
+on:
+  schedule:
+    - cron: '15 15 * * *'
+  workflow_dispatch:
+    inputs:
+      day:
+        description: 'Episode number (0 = next unpublished)'
+        type: number
+        default: 0
+      publish:
+        description: 'Publish live instead of preview'
+        type: boolean
+        default: false
+  push:
+    paths:
+      - '.github/workflows/bisastickverse-season.yml'
+permissions:
+  contents: write
+concurrency:
+  group: instagram-publishing
+  cancel-in-progress: false
+jobs:
+  season:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg espeak fonts-dejavu-core
+          pip install Pillow requests
+          git config user.name 'bisastickverse-bot'
+          git config user.email 'bisastickverse-bot@users.noreply.github.com'
+      - name: Validate season and Python syntax
+        run: |
+          python -m py_compile instagram-automation/render.py instagram-automation/season.py
+          python -c "import json; t=json.load(open('instagram-automation/episodes.json')); assert len(t)==30 and len({x['id'] for x in t})==30; assert all(len(x['storyboard'])==3 for x in t)"
+      - name: Render or publish next episode
+        run: python instagram-automation/season.py
+        env:
+          DAY: ${{ inputs.day || '0' }}
+          LIVE: ${{ vars.ENABLE_SEASON_PUBLISHING == 'true' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.publish)) && 'true' || 'false' }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_API_VERSION: ${{ vars.IG_API_VERSION }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: season-preview
+          path: instagram-automation/season_preview/
+          if-no-files-found: ignore
