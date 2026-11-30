@@ -1,0 +1,1052 @@
+[
+  {
+    "id": "pro-01",
+    "day": 1,
+    "category": "Launch",
+    "character": "Bisa",
+    "title": "Meet the Stickverse",
+    "hook": "Money feels complicated? Meet Bisa, Broke, Guru and Crypto.",
+    "lesson": "Four characters turn everyday money problems into short stories.",
+    "cta": "Follow for your next money lesson.",
+    "prop": "meet",
+    "caption": "Money feels complicated? Meet Bisa, Broke, Guru and Crypto. Four characters turn everyday money problems into short stories.\n\nFollow for your next money lesson.\nEducational content. Not personalized financial advice.\n#Bisastickverse #StickmanAnimation #MoneyStories",
+    "hashtags": [
+      "#Bisastickverse",
+      "#StickmanAnimation",
+      "#MoneyStories"
+    ],
+    "storyboard": [
+      {
+        "scene": 1,
+        "visual": "Bisa enters a spotlight with meet prop; title appears.",
+        "voice": "Money feels complicated? Meet Bisa, Broke, Guru and Crypto."
+      },
+      {
+        "scene": 2,
+        "visual": "Close-up of Bisa; meet moves into center; lesson appears.",
+        "voice": "Four characters turn everyday money problems into short stories."
+      },
+      {
+        "scene": 3,
+        "visual": "Bisa points toward viewer; branded end card.",
+        "voice": "Follow for your next money lesson."
+      }
+    ],
+    "cover": "Meet the Stickverse — Bisa with meet, navy background, gold headline, emerald accent"
+  },
+  {
+    "id": "pro-02",
+    "day": 2,
+    "category": "Comedy",
+    "character": "Broke",
+    "title": "Payday vs. bills",
+    "hook": "Broke celebrates payday. Then rent knocks on the door.",
+    "lesson": "He gives every expense a place in his budget before shopping.",
+    "cta": "Send this to your payday buddy.",
+    "prop": "wallet",
+    "caption": "Broke celebrates payday. Then rent knocks on the door. He gives every expense a place in his budget before shopping.\n\nSend this to your payday buddy.\nEducational content. Not personalized financial advice.\n#Bisastickverse #StickmanAnimation #MoneyComedy",
+    "hashtags": [
+      "#Bisastickverse",
+      "#StickmanAnimation",
+      "#MoneyComedy"
+    ],
+    "storyboard": [
+      {
+        "scene": 1,
+        "visual": "Broke enters a spotlight with wallet prop; title appears.",
+        "voice": "Broke celebrates payday. Then rent knocks on the door."
+      },
+      {
+        "scene": 2,
+        "visual": "Close-up of Broke; wallet moves into center; lesson appears.",
+        "voice": "He gives every expense a place in his budget before shopping."
+      },
+      {
+        "scene": 3,
+        "visual": "Broke points toward viewer; branded end card.",
+        "voice": "Send this to your payday buddy."
+      }
+    ],
+    "cover": "Payday vs. bills — Broke with wallet, navy background, gold headline, emerald accent"
+  },
+  {
+    "id": "pro-03",
+    "day": 3,
+    "category": "Market story",
+    "character": "Crypto",
+    "title": "The Bitcoin mystery",
+    "hook": "A mysterious name appears on a paper in 2008.",
+    "lesson": "Satoshi Nakamoto proposed Bitcoin; the network began in 2009. The identity remains unconfirmed.",
+    "cta": "Follow for more market history.",
+    "prop": "coin",
+    "caption": "A mysterious name appears on a paper in 2008. Satoshi Nakamoto proposed Bitcoin; the network began in 2009. The identity remains unconfirmed.\n\nFollow for more market history.\nEducational content. Not personalized financial advice.\n#Bisastickverse #StickmanAnimation #MarketEducation",
+    "hashtags": [
+      "#Bisastickverse",
+      "#StickmanAnimation",
+      "#MarketEducation"
+    ],
+    "storyboard": [
+      {
+        "scene": 1,
+        "visual": "Crypto enters a spotlight with coin prop; title appears.",
+        "voice": "A mysterious name appears on a paper in 2008."
+      },
+      {
+        "scene": 2,
+        "visual": "Close-up of Crypto; coin moves into center; lesson appears.",
+        "voice": "Satoshi Nakamoto proposed Bitcoin; the network began in 2009. The identity remains unconfirmed."
+      },
+      {
+        "scene": 3,
+        "visual": "Crypto points toward viewer; branded end card.",
+        "voice": "Follow for more market history."
+      }
+    ],
+    "cover": "The Bitcoin mystery — Crypto with coin, navy background, gold headline, emerald accent"
+  },
+  {
+    "id": "pro-04",
+    "day": 4,
+    "category": "Education",
+    "character": "Guru",
+    "title": "Emergency savings",
+    "hook": "Bisa's car breaks down on the way to work.",
+    "lesson": "A separate cash buffer can help absorb an unexpected repair without new debt.",
+    "cta": "Save this reminder.",
+    "prop": "wallet",
+    "caption": "Bisa's car breaks down on the way to work. A separate cash buffer can help absorb an unexpected repair without new debt.\n\nSave this reminder.\nEducational content. Not personalized financial advice.\n#Bisastickverse #StickmanAnimation #FinancialLiteracy",
+    "hashtags": [
+      "#Bisastickverse",
+      "#StickmanAnimation",
+      "#FinancialLiteracy"
+    ],
+    "storyboard": [
+      {
+        "scene": 1,
+        "visual": "Guru enters a spotlight with wallet prop; title appears.",
+        "voice": "Bisa's car breaks down on the way to work."
+      },
+      {
+        "scene": 2,
+        "visual": "Close-up of Guru; wallet moves into center; lesson appears.",
+        "voice": "A separate cash buffer can help absorb an unexpected repair without new debt."
+      },
+      {
+        "scene": 3,
+        "visual": "Guru points toward viewer; branded end card.",
+        "voice": "Save this reminder."
+      }
+    ],
+    "cover": "Emergency savings — Guru with wallet, navy background, gold headline, emerald accent"
+  },
+  {
+    "id": "pro-05",
+    "day": 5,
+    "category": "Comedy",
+    "character": "Broke",
+    "title": "Subscription monster",
+    "hook": "One tiny subscription becomes five. Broke checks his statement.",
+    "lesson": "Recurring charges add up. Review what you actually use.",
+    "cta": "Which subscription surprised you?",
+    "prop": "wallet",
+    "caption": "One tiny subscription becomes five. Broke checks his statement. Recurring charges add up. Review what you actually use.\n\nWhich subscription surprised you?\nEducational content. Not personalized financial advice.\n#Bisastickverse #StickmanAnimation #MoneyComedy",
+    "hashtags": [
+      "#Bisastickverse",
+      "#StickmanAnimation",
+      "#MoneyComedy"
+    ],
+    "storyboard": [
+      {
+        "scene": 1,
+        "visual": "Broke enters a spotlight with wallet prop; title appears.",
+        "voice": "One tiny subscription becomes five. Broke checks his statement."
+      },
+      {
+        "scene": 2,
+        "visual": "Close-up of Broke; wallet moves into center; lesson appears.",
+        "voice": "Recurring charges add up. Review what you actually use."
+      },
+      {
+        "scene": 3,
+        "visual": "Broke points toward viewer; branded end card.",
+        "voice": "Which subscription surprised you?"
+      }
+    ],
+    "cover": "Subscription monster — Broke with wallet, navy background, gold headline, emerald accent"
+  },
+  {
+    "id": "pro-06",
+    "day": 6,
+    "category": "Education",
+    "character": "Guru",
+    "title": "Inflation explained",
+    "hook": "Bisa brings the same money to the grocery store.",
+    "lesson": "When the general price level rises, purchasing power falls.",
+    "cta": "What price have you noticed changing?",
+    "prop": "basket",
+    "caption": "Bisa brings the same money to the grocery store. When the general price level rises, purchasing power falls.\n\nWhat price have you noticed changing?\nEducational content. Not personalized financial advice.\n#Bisastickverse #StickmanAnimation #FinancialLiteracy",
+    "hashtags": [
+      "#Bisastickverse",
+      "#StickmanAnimation",
+      "#FinancialLiteracy"
+    ],
+    "storyboard": [
+      {
+        "scene": 1,
+        "visual": "Guru enters a spotlight with basket prop; title appears.",
+        "voice": "Bisa brings the same money to the grocery store."
+      },
+      {
+        "scene": 2,
+        "visual": "Close-up of Guru; basket moves into center; lesson appears.",
+        "voice": "When the general price level rises, purchasing power falls."
+      },
+      {
+        "scene": 3,
+        "visual": "Guru points toward viewer; branded end card.",
+        "voice": "What price have you noticed changing?"
+      }
+    ],
+    "cover": "Inflation explained — Guru with basket, navy background, gold headline, emerald accent"
+  },
+  {
+    "id": "pro-07",
+    "day": 7,
+    "category": "Market story",
+    "character": "Crypto",
+    "title": "Gold versus Bitcoin",
+    "hook": "Crypto puts gold and Bitcoin on opposite sides of a scale.",
+    "lesson": "Both prices fluctuate; they have different histories and risks. Neither guarantees returns.",
+    "cta": "What asset should we explain next?",
+    "prop": "coin",
+    "caption": "Crypto puts gold and Bitcoin on opposite sides of a scale. Both prices fluctuate; they have different histories and risks. Neither guarantees returns.\n\nWhat asset should we explain next?\nEducational content. Not personalized financial advice.\n#Bisastickverse #StickmanAnimation #MarketEducation",
+    "hashtags": [
+      "#Bisastickverse",
+      "#StickmanAnimation",
+      "#MarketEducation"
+    ],
+    "storyboard": [
+      {
+        "scene": 1,
+        "visual": "Crypto enters a spotlight with coin prop; title appears.",
+        "voice": "Crypto puts gold and Bitcoin on opposite sides of a scale."
+      },
+      {
+        "scene": 2,
+        "visual": "Close-up of Crypto; coin moves into center; lesson appears.",
+        "voice": "Both prices fluctuate; they have different histories and risks. Neither guarantees returns."
+      },
+      {
+        "scene": 3,
+        "visual": "Crypto points toward viewer; branded end card.",
+        "voice": "What asset should we explain next?"
+      }
+    ],
+    "cover": "Gold versus Bitcoin — Crypto with coin, navy background, gold headline, emerald accent"
+  },
+  {
+    "id": "pro-08",
+    "day": 8,
+    "category": "Comedy",
+    "character": "Broke",
+    "title": "The impulse purchase",
+    "hook": "Broke sees a shiny gadget and forgets his budget.",
+    "lesson": "Waiting a day before an optional purchase can help you reconsider.",
+    "cta": "Send this to your shopping buddy.",
+    "prop": "basket",
+    "caption": "Broke sees a shiny gadget and forgets his budget. Waiting a day before an optional purchase can help you reconsider.\n\nSend this to your shopping buddy.\nEducational content. Not personalized financial advice.\n#Bisastickverse #StickmanAnimation #MoneyComedy",
+    "hashtags": [
+      "#Bisastickverse",
+      "#StickmanAnimation",
+      "#MoneyComedy"
+    ],
+    "storyboard": [
+      {
+        "scene": 1,
+        "visual": "Broke enters a spotlight with basket prop; title appears.",
+        "voice": "Broke sees a shiny gadget and forgets his budget."
+      },
+      {
+        "scene": 2,
+        "visual": "Close-up of Broke; basket moves into center; lesson appears.",
+        "voice": "Waiting a day before an optional purchase can help you reconsider."
+      },
+      {
+        "scene": 3,
+        "visual": "Broke points toward viewer; branded end card.",
+        "voice": "Send this to your shopping buddy."
+      }
+    ],
+    "cover": "The impulse purchase — Broke with basket, navy background, gold headline, emerald accent"
+  },
+  {
+    "id": "pro-09",
+    "day": 9,
+    "category": "Education",
+    "character": "Guru",
+    "title": "Compound interest",
+    "hook": "Guru rolls a small snowball down a hill.",
+    "lesson": "Interest that stays invested can earn interest itself. Growth depends on the rate and time.",
+    "cta": "Save for your next money lesson.",
+    "prop": "chart",
+    "caption": "Guru rolls a small snowball down a hill. Interest that stays invested can earn interest itself. Growth depends on the rate and time.\n\nSave for your next money lesson.\nEducational content. Not personalized financial advice.\n#Bisastickverse #StickmanAnimation #FinancialLiteracy",
+    "hashtags": [
+      "#Bisastickverse",
+      "#StickmanAnimation",
+      "#FinancialLiteracy"
+    ],
+    "storyboard": [
+      {
+        "scene": 1,
+        "visual": "Guru enters a spotlight with chart prop; title appears.",
+        "voice": "Guru rolls a small snowball down a hill."
+      },
+      {
+        "scene": 2,
+        "visual": "Close-up of Guru; chart moves into center; lesson appears.",
+        "voice": "Interest that stays invested can earn interest itself. Growth depends on the rate and time."
+      },
+      {
+        "scene": 3,
+        "visual": "Guru points toward viewer; branded end card.",
+        "voice": "Save for your next money lesson."
+      }
+    ],
+    "cover": "Compound interest — Guru with chart, navy background, gold headline, emerald accent"
+  },
+  {
+    "id": "pro-10",
+    "day": 10,
+    "category": "Business",
+    "character": "Bisa",
+    "title": "Revenue is not profit",
+    "hook": "Bisa sells lemonade and celebrates every sale.",
+    "lesson": "Revenue is money earned from sales. Profit is what remains after expenses.",
+    "cta": "Follow for simple business stories.",
+    "prop": "chart",
+    "caption": "Bisa sells lemonade and celebrates every sale. Revenue is money earned from sales. Profit is what remains after expenses.\n\nFollow for simple business stories.\nEducational content. Not personalized financial advice.\n#Bisastickverse #StickmanAnimation #BusinessBasics",
+    "hashtags": [
+      "#Bisastickverse",
+      "#StickmanAnimation",
+      "#BusinessBasics"
+    ],
+    "storyboard": [
+      {
+        "scene": 1,
+        "visual": "Bisa enters a spotlight with chart prop; title appears.",
+        "voice": "Bisa sells lemonade and celebrates every sale."
+      },
+      {
+        "scene": 2,
+        "visual": "Close-up of Bisa; chart moves into center; lesson appears.",
+        "voice": "Revenue is money earned from sales. Profit is what remains after expenses."
+      },
+      {
+        "scene": 3,
+        "visual": "Bisa points toward viewer; branded end card.",
+        "voice": "Follow for simple business stories."
+      }
+    ],
+    "cover": "Revenue is not profit — Bisa with chart, navy background, gold headline, emerald accent"
+  },
+  {
+    "id": "pro-11",
+    "day": 11,
+    "category": "Comedy",
+    "character": "Broke",
+    "title": "Minimum payment trap",
+    "hook": "Broke sees a tiny minimum payment and smiles.",
+    "lesson": "Paying only the minimum can prolong debt and increase interest costs.",
+    "cta": "Read the repayment details.",
+    "prop": "wallet",
+    "caption": "Broke sees a tiny minimum payment and smiles. Paying only the minimum can prolong debt and increase interest costs.\n\nRead the repayment details.\nEducational content. Not personalized financial advice.\n#Bisastickverse #StickmanAnimation #MoneyComedy",
+    "hashtags": [
+      "#Bisastickverse",
+      "#StickmanAnimation",
+      "#MoneyComedy"
+    ],
+    "storyboard": [
+      {
+        "scene": 1,
+        "visual": "Broke enters a spotlight with wallet prop; title appears.",
+        "voice": "Broke sees a tiny minimum payment and smiles."
+      },
+      {
+        "scene": 2,
+        "visual": "Close-up of Broke; wallet moves into center; lesson appears.",
+        "voice": "Paying only the minimum can prolong debt and increase interest costs."
+      },
+      {
+        "scene": 3,
+        "visual": "Broke points toward viewer; branded end card.",
+        "voice": "Read the repayment details."
+      }
+    ],
+    "cover": "Minimum payment trap — Broke with wallet, navy background, gold headline, emerald accent"
+  },
+  {
+    "id": "pro-12",
+    "day": 12,
+    "category": "Education",
+    "character": "Guru",
+    "title": "Diversification",
+    "hook": "Bisa puts all his eggs into one basket.",
+    "lesson": "Spreading investments can reduce concentration risk, but cannot prevent all losses.",
+    "cta": "Save this investing concept.",
+    "prop": "basket",
+    "caption": "Bisa puts all his eggs into one basket. Spreading investments can reduce concentration risk, but cannot prevent all losses.\n\nSave this investing concept.\nEducational content. Not personalized financial advice.\n#Bisastickverse #StickmanAnimation #FinancialLiteracy",
+    "hashtags": [
+      "#Bisastickverse",
+      "#StickmanAnimation",
+      "#FinancialLiteracy"
+    ],
+    "storyboard": [
+      {
+        "scene": 1,
+        "visual": "Guru enters a spotlight with basket prop; title appears.",
+        "voice": "Bisa puts all his eggs into one basket."
+      },
+      {
+        "scene": 2,
+        "visual": "Close-up of Guru; basket moves into center; lesson appears.",
+        "voice": "Spreading investments can reduce concentration risk, but cannot prevent all losses."
+      },
+      {
+        "scene": 3,
+        "visual": "Guru points toward viewer; branded end card.",
+        "voice": "Save this investing concept."
+      }
+    ],
+    "cover": "Diversification — Guru with basket, navy background, gold headline, emerald accent"
+  },
+  {
+    "id": "pro-13",
+    "day": 13,
+    "category": "Market story",
+    "character": "Crypto",
+    "title": "Why oil prices move",
+    "hook": "Crypto watches an oil barrel rise and fall on a chart.",
+    "lesson": "Supply, demand and expectations can move oil prices. No single factor explains every change.",
+    "cta": "Follow for market stories.",
+    "prop": "chart",
+    "caption": "Crypto watches an oil barrel rise and fall on a chart. Supply, demand and expectations can move oil prices. No single factor explains every change.\n\nFollow for market stories.\nEducational content. Not personalized financial advice.\n#Bisastickverse #StickmanAnimation #MarketEducation",
+    "hashtags": [
+      "#Bisastickverse",
+      "#StickmanAnimation",
+      "#MarketEducation"
+    ],
+    "storyboard": [
+      {
+        "scene": 1,
+        "visual": "Crypto enters a spotlight with chart prop; title appears.",
+        "voice": "Crypto watches an oil barrel rise and fall on a chart."
+      },
+      {
+        "scene": 2,
+        "visual": "Close-up of Crypto; chart moves into center; lesson appears.",
+        "voice": "Supply, demand and expectations can move oil prices. No single factor explains every change."
+      },
+      {
+        "scene": 3,
+        "visual": "Crypto points toward viewer; branded end card.",
+        "voice": "Follow for market stories."
+      }
+    ],
+    "cover": "Why oil prices move — Crypto with chart, navy background, gold headline, emerald accent"
+  },
+  {
+    "id": "pro-14",
+    "day": 14,
+    "category": "Mindset",
+    "character": "Bisa",
+    "title": "The first money goal",
+    "hook": "Bisa wants everything at once and gets nowhere.",
+    "lesson": "A specific goal and realistic timeline make progress easier to track.",
+    "cta": "Name one goal for this month.",
+    "prop": "chart",
+    "caption": "Bisa wants everything at once and gets nowhere. A specific goal and realistic timeline make progress easier to track.\n\nName one goal for this month.\nEducational content. Not personalized financial advice.\n#Bisastickverse #StickmanAnimation #MoneyHabits",
+    "hashtags": [
+      "#Bisastickverse",
+      "#StickmanAnimation",
+      "#MoneyHabits"
+    ],
+    "storyboard": [
+      {
+        "scene": 1,
+        "visual": "Bisa enters a spotlight with chart prop; title appears.",
+        "voice": "Bisa wants everything at once and gets nowhere."
+      },
+      {
+        "scene": 2,
+        "visual": "Close-up of Bisa; chart moves into center; lesson appears.",
+        "voice": "A specific goal and realistic timeline make progress easier to track."
+      },
+      {
+        "scene": 3,
+        "visual": "Bisa points toward viewer; branded end card.",
+        "voice": "Name one goal for this month."
+      }
+    ],
+    "cover": "The first money goal — Bisa with chart, navy background, gold headline, emerald accent"
+  },
+  {
+    "id": "pro-15",
+    "day": 15,
+    "category": "Comedy",
+    "character": "Broke",
+    "title": "Lifestyle inflation",
+    "hook": "Broke gets a raise. His shopping cart gets a raise too.",
+    "lesson": "Higher income does not automatically mean higher savings.",
+    "cta": "Share with a friend who relates.",
+    "prop": "basket",
+    "caption": "Broke gets a raise. His shopping cart gets a raise too. Higher income does not automatically mean higher savings.\n\nShare with a friend who relates.\nEducational content. Not personalized financial advice.\n#Bisastickverse #StickmanAnimation #MoneyComedy",
+    "hashtags": [
+      "#Bisastickverse",
+      "#StickmanAnimation",
+      "#MoneyComedy"
+    ],
+    "storyboard": [
+      {
+        "scene": 1,
+        "visual": "Broke enters a spotlight with basket prop; title appears.",
+        "voice": "Broke gets a raise. His shopping cart gets a raise too."
+      },
+      {
+        "scene": 2,
+        "visual": "Close-up of Broke; basket moves into center; lesson appears.",
+        "voice": "Higher income does not automatically mean higher savings."
+      },
+      {
+        "scene": 3,
+        "visual": "Broke points toward viewer; branded end card.",
+        "voice": "Share with a friend who relates."
+      }
+    ],
+    "cover": "Lifestyle inflation — Broke with basket, navy background, gold headline, emerald accent"
+  },
+  {
+    "id": "pro-16",
+    "day": 16,
+    "category": "Education",
+    "character": "Guru",
+    "title": "What is an ETF?",
+    "hook": "Guru offers a basket instead of a single fruit.",
+    "lesson": "An exchange traded fund holds assets and trades on an exchange. Its price can fall.",
+    "cta": "Save this investing definition.",
+    "prop": "basket",
+    "caption": "Guru offers a basket instead of a single fruit. An exchange traded fund holds assets and trades on an exchange. Its price can fall.\n\nSave this investing definition.\nEducational content. Not personalized financial advice.\n#Bisastickverse #StickmanAnimation #FinancialLiteracy",
+    "hashtags": [
+      "#Bisastickverse",
+      "#StickmanAnimation",
+      "#FinancialLiteracy"
+    ],
+    "storyboard": [
+      {
+        "scene": 1,
+        "visual": "Guru enters a spotlight with basket prop; title appears.",
+        "voice": "Guru offers a basket instead of a single fruit."
+      },
+      {
+        "scene": 2,
+        "visual": "Close-up of Guru; basket moves into center; lesson appears.",
+        "voice": "An exchange traded fund holds assets and trades on an exchange. Its price can fall."
+      },
+      {
+        "scene": 3,
+        "visual": "Guru points toward viewer; branded end card.",
+        "voice": "Save this investing definition."
+      }
+    ],
+    "cover": "What is an ETF? — Guru with basket, navy background, gold headline, emerald accent"
+  },
+  {
+    "id": "pro-17",
+    "day": 17,
+    "category": "Business",
+    "character": "Bisa",
+    "title": "Cash flow matters",
+    "hook": "Bisa sells products but customers pay next month.",
+    "lesson": "A business needs cash when bills are due, even if its sales look strong.",
+    "cta": "Follow for business basics.",
+    "prop": "wallet",
+    "caption": "Bisa sells products but customers pay next month. A business needs cash when bills are due, even if its sales look strong.\n\nFollow for business basics.\nEducational content. Not personalized financial advice.\n#Bisastickverse #StickmanAnimation #BusinessBasics",
+    "hashtags": [
+      "#Bisastickverse",
+      "#StickmanAnimation",
+      "#BusinessBasics"
+    ],
+    "storyboard": [
+      {
+        "scene": 1,
+        "visual": "Bisa enters a spotlight with wallet prop; title appears.",
+        "voice": "Bisa sells products but customers pay next month."
+      },
+      {
+        "scene": 2,
+        "visual": "Close-up of Bisa; wallet moves into center; lesson appears.",
+        "voice": "A business needs cash when bills are due, even if its sales look strong."
+      },
+      {
+        "scene": 3,
+        "visual": "Bisa points toward viewer; branded end card.",
+        "voice": "Follow for business basics."
+      }
+    ],
+    "cover": "Cash flow matters — Bisa with wallet, navy background, gold headline, emerald accent"
+  },
+  {
+    "id": "pro-18",
+    "day": 18,
+    "category": "Market story",
+    "character": "Crypto",
+    "title": "Why rates matter",
+    "hook": "Crypto watches a central bank move a giant dial.",
+    "lesson": "Policy rates can influence borrowing costs and financial conditions, with effects that vary over time.",
+    "cta": "Save for the next rate headline.",
+    "prop": "chart",
+    "caption": "Crypto watches a central bank move a giant dial. Policy rates can influence borrowing costs and financial conditions, with effects that vary over time.\n\nSave for the next rate headline.\nEducational content. Not personalized financial advice.\n#Bisastickverse #StickmanAnimation #MarketEducation",
+    "hashtags": [
+      "#Bisastickverse",
+      "#StickmanAnimation",
+      "#MarketEducation"
+    ],
+    "storyboard": [
+      {
+        "scene": 1,
+        "visual": "Crypto enters a spotlight with chart prop; title appears.",
+        "voice": "Crypto watches a central bank move a giant dial."
+      },
+      {
+        "scene": 2,
+        "visual": "Close-up of Crypto; chart moves into center; lesson appears.",
+        "voice": "Policy rates can influence borrowing costs and financial conditions, with effects that vary over time."
+      },
+      {
+        "scene": 3,
+        "visual": "Crypto points toward viewer; branded end card.",
+        "voice": "Save for the next rate headline."
+      }
+    ],
+    "cover": "Why rates matter — Crypto with chart, navy background, gold headline, emerald accent"
+  },
+  {
+    "id": "pro-19",
+    "day": 19,
+    "category": "Comedy",
+    "character": "Broke",
+    "title": "Needs versus wants",
+    "hook": "Broke puts designer shoes next to groceries.",
+    "lesson": "Essentials and optional purchases serve different purposes. A budget makes room for choices.",
+    "cta": "Which would you choose first?",
+    "prop": "basket",
+    "caption": "Broke puts designer shoes next to groceries. Essentials and optional purchases serve different purposes. A budget makes room for choices.\n\nWhich would you choose first?\nEducational content. Not personalized financial advice.\n#Bisastickverse #StickmanAnimation #MoneyComedy",
+    "hashtags": [
+      "#Bisastickverse",
+      "#StickmanAnimation",
+      "#MoneyComedy"
+    ],
+    "storyboard": [
+      {
+        "scene": 1,
+        "visual": "Broke enters a spotlight with basket prop; title appears.",
+        "voice": "Broke puts designer shoes next to groceries."
+      },
+      {
+        "scene": 2,
+        "visual": "Close-up of Broke; basket moves into center; lesson appears.",
+        "voice": "Essentials and optional purchases serve different purposes. A budget makes room for choices."
+      },
+      {
+        "scene": 3,
+        "visual": "Broke points toward viewer; branded end card.",
+        "voice": "Which would you choose first?"
+      }
+    ],
+    "cover": "Needs versus wants — Broke with basket, navy background, gold headline, emerald accent"
+  },
+  {
+    "id": "pro-20",
+    "day": 20,
+    "category": "Education",
+    "character": "Guru",
+    "title": "Currency exchange",
+    "hook": "Bisa sends dirhams home and checks the final amount.",
+    "lesson": "Exchange rates and transfer fees affect how much the recipient receives.",
+    "cta": "Compare the final amount, not just fees.",
+    "prop": "coin",
+    "caption": "Bisa sends dirhams home and checks the final amount. Exchange rates and transfer fees affect how much the recipient receives.\n\nCompare the final amount, not just fees.\nEducational content. Not personalized financial advice.\n#Bisastickverse #StickmanAnimation #FinancialLiteracy",
+    "hashtags": [
+      "#Bisastickverse",
+      "#StickmanAnimation",
+      "#FinancialLiteracy"
+    ],
+    "storyboard": [
+      {
+        "scene": 1,
+        "visual": "Guru enters a spotlight with coin prop; title appears.",
+        "voice": "Bisa sends dirhams home and checks the final amount."
+      },
+      {
+        "scene": 2,
+        "visual": "Close-up of Guru; coin moves into center; lesson appears.",
+        "voice": "Exchange rates and transfer fees affect how much the recipient receives."
+      },
+      {
+        "scene": 3,
+        "visual": "Guru points toward viewer; branded end card.",
+        "voice": "Compare the final amount, not just fees."
+      }
+    ],
+    "cover": "Currency exchange — Guru with coin, navy background, gold headline, emerald accent"
+  },
+  {
+    "id": "pro-21",
+    "day": 21,
+    "category": "Market story",
+    "character": "Crypto",
+    "title": "Market panic",
+    "hook": "A red chart makes Crypto's friend run in circles.",
+    "lesson": "Markets fluctuate. A price drop alone does not explain the value or risk of an investment.",
+    "cta": "Read the facts before reacting.",
+    "prop": "chart",
+    "caption": "A red chart makes Crypto's friend run in circles. Markets fluctuate. A price drop alone does not explain the value or risk of an investment.\n\nRead the facts before reacting.\nEducational content. Not personalized financial advice.\n#Bisastickverse #StickmanAnimation #MarketEducation",
+    "hashtags": [
+      "#Bisastickverse",
+      "#StickmanAnimation",
+      "#MarketEducation"
+    ],
+    "storyboard": [
+      {
+        "scene": 1,
+        "visual": "Crypto enters a spotlight with chart prop; title appears.",
+        "voice": "A red chart makes Crypto's friend run in circles."
+      },
+      {
+        "scene": 2,
+        "visual": "Close-up of Crypto; chart moves into center; lesson appears.",
+        "voice": "Markets fluctuate. A price drop alone does not explain the value or risk of an investment."
+      },
+      {
+        "scene": 3,
+        "visual": "Crypto points toward viewer; branded end card.",
+        "voice": "Read the facts before reacting."
+      }
+    ],
+    "cover": "Market panic — Crypto with chart, navy background, gold headline, emerald accent"
+  },
+  {
+    "id": "pro-22",
+    "day": 22,
+    "category": "Mindset",
+    "character": "Bisa",
+    "title": "Small habits",
+    "hook": "Bisa tries to change every habit on Monday.",
+    "lesson": "A repeatable routine is easier to maintain than a dramatic one-off effort.",
+    "cta": "Pick one money habit today.",
+    "prop": "chart",
+    "caption": "Bisa tries to change every habit on Monday. A repeatable routine is easier to maintain than a dramatic one-off effort.\n\nPick one money habit today.\nEducational content. Not personalized financial advice.\n#Bisastickverse #StickmanAnimation #MoneyHabits",
+    "hashtags": [
+      "#Bisastickverse",
+      "#StickmanAnimation",
+      "#MoneyHabits"
+    ],
+    "storyboard": [
+      {
+        "scene": 1,
+        "visual": "Bisa enters a spotlight with chart prop; title appears.",
+        "voice": "Bisa tries to change every habit on Monday."
+      },
+      {
+        "scene": 2,
+        "visual": "Close-up of Bisa; chart moves into center; lesson appears.",
+        "voice": "A repeatable routine is easier to maintain than a dramatic one-off effort."
+      },
+      {
+        "scene": 3,
+        "visual": "Bisa points toward viewer; branded end card.",
+        "voice": "Pick one money habit today."
+      }
+    ],
+    "cover": "Small habits — Bisa with chart, navy background, gold headline, emerald accent"
+  },
+  {
+    "id": "pro-23",
+    "day": 23,
+    "category": "Comedy",
+    "character": "Broke",
+    "title": "The sale illusion",
+    "hook": "Broke buys something he never needed because it is on sale.",
+    "lesson": "A discount still costs money. Compare the purchase with your actual priorities.",
+    "cta": "Send this to your bargain hunter.",
+    "prop": "basket",
+    "caption": "Broke buys something he never needed because it is on sale. A discount still costs money. Compare the purchase with your actual priorities.\n\nSend this to your bargain hunter.\nEducational content. Not personalized financial advice.\n#Bisastickverse #StickmanAnimation #MoneyComedy",
+    "hashtags": [
+      "#Bisastickverse",
+      "#StickmanAnimation",
+      "#MoneyComedy"
+    ],
+    "storyboard": [
+      {
+        "scene": 1,
+        "visual": "Broke enters a spotlight with basket prop; title appears.",
+        "voice": "Broke buys something he never needed because it is on sale."
+      },
+      {
+        "scene": 2,
+        "visual": "Close-up of Broke; basket moves into center; lesson appears.",
+        "voice": "A discount still costs money. Compare the purchase with your actual priorities."
+      },
+      {
+        "scene": 3,
+        "visual": "Broke points toward viewer; branded end card.",
+        "voice": "Send this to your bargain hunter."
+      }
+    ],
+    "cover": "The sale illusion — Broke with basket, navy background, gold headline, emerald accent"
+  },
+  {
+    "id": "pro-24",
+    "day": 24,
+    "category": "Education",
+    "character": "Guru",
+    "title": "Risk and reward",
+    "hook": "Bisa asks for huge returns with no possible loss.",
+    "lesson": "Higher potential returns can involve greater risk. No investment return is certain.",
+    "cta": "Save this reminder.",
+    "prop": "chart",
+    "caption": "Bisa asks for huge returns with no possible loss. Higher potential returns can involve greater risk. No investment return is certain.\n\nSave this reminder.\nEducational content. Not personalized financial advice.\n#Bisastickverse #StickmanAnimation #FinancialLiteracy",
+    "hashtags": [
+      "#Bisastickverse",
+      "#StickmanAnimation",
+      "#FinancialLiteracy"
+    ],
+    "storyboard": [
+      {
+        "scene": 1,
+        "visual": "Guru enters a spotlight with chart prop; title appears.",
+        "voice": "Bisa asks for huge returns with no possible loss."
+      },
+      {
+        "scene": 2,
+        "visual": "Close-up of Guru; chart moves into center; lesson appears.",
+        "voice": "Higher potential returns can involve greater risk. No investment return is certain."
+      },
+      {
+        "scene": 3,
+        "visual": "Guru points toward viewer; branded end card.",
+        "voice": "Save this reminder."
+      }
+    ],
+    "cover": "Risk and reward — Guru with chart, navy background, gold headline, emerald accent"
+  },
+  {
+    "id": "pro-25",
+    "day": 25,
+    "category": "Business",
+    "character": "Bisa",
+    "title": "Break-even explained",
+    "hook": "Bisa counts cups at his lemonade stand.",
+    "lesson": "Break-even is the point where revenue covers costs, with neither profit nor loss.",
+    "cta": "Follow for more business lessons.",
+    "prop": "chart",
+    "caption": "Bisa counts cups at his lemonade stand. Break-even is the point where revenue covers costs, with neither profit nor loss.\n\nFollow for more business lessons.\nEducational content. Not personalized financial advice.\n#Bisastickverse #StickmanAnimation #BusinessBasics",
+    "hashtags": [
+      "#Bisastickverse",
+      "#StickmanAnimation",
+      "#BusinessBasics"
+    ],
+    "storyboard": [
+      {
+        "scene": 1,
+        "visual": "Bisa enters a spotlight with chart prop; title appears.",
+        "voice": "Bisa counts cups at his lemonade stand."
+      },
+      {
+        "scene": 2,
+        "visual": "Close-up of Bisa; chart moves into center; lesson appears.",
+        "voice": "Break-even is the point where revenue covers costs, with neither profit nor loss."
+      },
+      {
+        "scene": 3,
+        "visual": "Bisa points toward viewer; branded end card.",
+        "voice": "Follow for more business lessons."
+      }
+    ],
+    "cover": "Break-even explained — Bisa with chart, navy background, gold headline, emerald accent"
+  },
+  {
+    "id": "pro-26",
+    "day": 26,
+    "category": "Market story",
+    "character": "Crypto",
+    "title": "The market headline test",
+    "hook": "Crypto sees a dramatic headline on his phone.",
+    "lesson": "Check the date, original source and context before treating a headline as a fact.",
+    "cta": "Share with a news-loving friend.",
+    "prop": "coin",
+    "caption": "Crypto sees a dramatic headline on his phone. Check the date, original source and context before treating a headline as a fact.\n\nShare with a news-loving friend.\nEducational content. Not personalized financial advice.\n#Bisastickverse #StickmanAnimation #MarketEducation",
+    "hashtags": [
+      "#Bisastickverse",
+      "#StickmanAnimation",
+      "#MarketEducation"
+    ],
+    "storyboard": [
+      {
+        "scene": 1,
+        "visual": "Crypto enters a spotlight with coin prop; title appears.",
+        "voice": "Crypto sees a dramatic headline on his phone."
+      },
+      {
+        "scene": 2,
+        "visual": "Close-up of Crypto; coin moves into center; lesson appears.",
+        "voice": "Check the date, original source and context before treating a headline as a fact."
+      },
+      {
+        "scene": 3,
+        "visual": "Crypto points toward viewer; branded end card.",
+        "voice": "Share with a news-loving friend."
+      }
+    ],
+    "cover": "The market headline test — Crypto with coin, navy background, gold headline, emerald accent"
+  },
+  {
+    "id": "pro-27",
+    "day": 27,
+    "category": "Comedy",
+    "character": "Broke",
+    "title": "The instant millionaire pitch",
+    "hook": "A stranger promises Broke guaranteed huge profits.",
+    "lesson": "Pressure tactics and guaranteed high returns are warning signs of possible scams.",
+    "cta": "Verify before sending money.",
+    "prop": "wallet",
+    "caption": "A stranger promises Broke guaranteed huge profits. Pressure tactics and guaranteed high returns are warning signs of possible scams.\n\nVerify before sending money.\nEducational content. Not personalized financial advice.\n#Bisastickverse #StickmanAnimation #MoneyComedy",
+    "hashtags": [
+      "#Bisastickverse",
+      "#StickmanAnimation",
+      "#MoneyComedy"
+    ],
+    "storyboard": [
+      {
+        "scene": 1,
+        "visual": "Broke enters a spotlight with wallet prop; title appears.",
+        "voice": "A stranger promises Broke guaranteed huge profits."
+      },
+      {
+        "scene": 2,
+        "visual": "Close-up of Broke; wallet moves into center; lesson appears.",
+        "voice": "Pressure tactics and guaranteed high returns are warning signs of possible scams."
+      },
+      {
+        "scene": 3,
+        "visual": "Broke points toward viewer; branded end card.",
+        "voice": "Verify before sending money."
+      }
+    ],
+    "cover": "The instant millionaire pitch — Broke with wallet, navy background, gold headline, emerald accent"
+  },
+  {
+    "id": "pro-28",
+    "day": 28,
+    "category": "Education",
+    "character": "Guru",
+    "title": "Debt costs",
+    "hook": "Guru compares two loans with different fees.",
+    "lesson": "Compare interest, fees and total repayment, not just the monthly installment.",
+    "cta": "Save before your next borrowing decision.",
+    "prop": "wallet",
+    "caption": "Guru compares two loans with different fees. Compare interest, fees and total repayment, not just the monthly installment.\n\nSave before your next borrowing decision.\nEducational content. Not personalized financial advice.\n#Bisastickverse #StickmanAnimation #FinancialLiteracy",
+    "hashtags": [
+      "#Bisastickverse",
+      "#StickmanAnimation",
+      "#FinancialLiteracy"
+    ],
+    "storyboard": [
+      {
+        "scene": 1,
+        "visual": "Guru enters a spotlight with wallet prop; title appears.",
+        "voice": "Guru compares two loans with different fees."
+      },
+      {
+        "scene": 2,
+        "visual": "Close-up of Guru; wallet moves into center; lesson appears.",
+        "voice": "Compare interest, fees and total repayment, not just the monthly installment."
+      },
+      {
+        "scene": 3,
+        "visual": "Guru points toward viewer; branded end card.",
+        "voice": "Save before your next borrowing decision."
+      }
+    ],
+    "cover": "Debt costs — Guru with wallet, navy background, gold headline, emerald accent"
+  },
+  {
+    "id": "pro-29",
+    "day": 29,
+    "category": "Mindset",
+    "character": "Bisa",
+    "title": "The monthly checkup",
+    "hook": "Bisa opens a notebook instead of a shopping app.",
+    "lesson": "Review your spending, savings and debts regularly to see what changed.",
+    "cta": "Make time for your money checkup.",
+    "prop": "chart",
+    "caption": "Bisa opens a notebook instead of a shopping app. Review your spending, savings and debts regularly to see what changed.\n\nMake time for your money checkup.\nEducational content. Not personalized financial advice.\n#Bisastickverse #StickmanAnimation #MoneyHabits",
+    "hashtags": [
+      "#Bisastickverse",
+      "#StickmanAnimation",
+      "#MoneyHabits"
+    ],
+    "storyboard": [
+      {
+        "scene": 1,
+        "visual": "Bisa enters a spotlight with chart prop; title appears.",
+        "voice": "Bisa opens a notebook instead of a shopping app."
+      },
+      {
+        "scene": 2,
+        "visual": "Close-up of Bisa; chart moves into center; lesson appears.",
+        "voice": "Review your spending, savings and debts regularly to see what changed."
+      },
+      {
+        "scene": 3,
+        "visual": "Bisa points toward viewer; branded end card.",
+        "voice": "Make time for your money checkup."
+      }
+    ],
+    "cover": "The monthly checkup — Bisa with chart, navy background, gold headline, emerald accent"
+  },
+  {
+    "id": "pro-30",
+    "day": 30,
+    "category": "Launch",
+    "character": "Bisa",
+    "title": "Thirty days of money stories",
+    "hook": "Bisa, Broke, Guru and Crypto reunite for a final lesson.",
+    "lesson": "Money skills grow through learning, practice and better questions. Keep the story going.",
+    "cta": "Which character should return next?",
+    "prop": "meet",
+    "caption": "Bisa, Broke, Guru and Crypto reunite for a final lesson. Money skills grow through learning, practice and better questions. Keep the story going.\n\nWhich character should return next?\nEducational content. Not personalized financial advice.\n#Bisastickverse #StickmanAnimation #MoneyStories",
+    "hashtags": [
+      "#Bisastickverse",
+      "#StickmanAnimation",
+      "#MoneyStories"
+    ],
+    "storyboard": [
+      {
+        "scene": 1,
+        "visual": "Bisa enters a spotlight with meet prop; title appears.",
+        "voice": "Bisa, Broke, Guru and Crypto reunite for a final lesson."
+      },
+      {
+        "scene": 2,
+        "visual": "Close-up of Bisa; meet moves into center; lesson appears.",
+        "voice": "Money skills grow through learning, practice and better questions. Keep the story going."
+      },
+      {
+        "scene": 3,
+        "visual": "Bisa points toward viewer; branded end card.",
+        "voice": "Which character should return next?"
+      }
+    ],
+    "cover": "Thirty days of money stories — Bisa with meet, navy background, gold headline, emerald accent"
+  }
+]
