@@ -24,6 +24,8 @@ jobs:
         working-directory: instagram-automation
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -44,7 +46,7 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_API_VERSION: ${{ vars.IG_API_VERSION }}
-      - name: Verify Instagram account on manual preview
+      - name: Verify Facebook Graph account on manual preview
         if: github.event_name == 'workflow_dispatch' && !inputs.publish
         run: python verify.py
         env:
