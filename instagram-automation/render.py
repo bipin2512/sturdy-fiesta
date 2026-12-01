@@ -1,5 +1,6 @@
 import argparse,json,math,subprocess,tempfile,wave
 from pathlib import Path
+from narration import narrate
 from PIL import Image,ImageDraw,ImageFont
 P=Path(__file__).resolve().parent
 W,H=1080,1920
@@ -58,7 +59,7 @@ def render(t,out):
  with tempfile.TemporaryDirectory() as td:
   temp=Path(td); clips=[]
   for i,scene in enumerate(t['storyboard']):
-   audio=temp/f'{i}.wav';subprocess.run(['espeak','-v','en-us','-s','155','-w',str(audio),scene['voice']],check=True)
+   audio=temp/f'{i}.wav';narrate(scene['voice'],audio)
    with wave.open(str(audio)) as f: seconds=f.getnframes()/f.getframerate()
    duration=max(3,seconds+.4); n=math.ceil(duration*24);duration=n/24
    clip=temp/f'{i}.mp4'; cmd=['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1080x1920','-r','24','-i','-','-i',str(audio),'-af','apad','-t',str(duration),'-c:v','libx264','-preset','ultrafast','-crf','23','-pix_fmt','yuv420p','-c:a','aac','-ar','48000','-ac','2','-movflags','+faststart',str(clip)]
