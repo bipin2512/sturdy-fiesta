@@ -15,7 +15,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r instagram-automation/requirements.txt
-      - name: Verify account without posting
+      - name: Verify Facebook Graph account and publishing quota
         run: python instagram-automation/verify.py
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
@@ -24,9 +24,15 @@ jobs:
       - name: Check live publishing switch
         env:
           ENABLE: ${{ vars.ENABLE_PUBLISHING }}
+          SEASON: ${{ vars.ENABLE_SEASON_PUBLISHING }}
         run: |
-          if [ "$ENABLE" != true ]; then
+          if [ "${ENABLE,,}" != true ]; then
             echo "::warning::Live publishing is not enabled."
           else
-            echo "Live publishing switch enabled."
+            echo "Financial news publishing switch enabled."
+          fi
+          if [ "${SEASON,,}" != true ]; then
+            echo "::warning::Season publishing is not enabled."
+          else
+            echo "Season publishing switch enabled."
           fi
