@@ -34,7 +34,7 @@ jobs:
         run: |
           pip install Pillow google-api-python-client google-auth requests
           sudo apt-get update -qq
-          sudo apt-get install -y ffmpeg espeak fonts-dejavu-core
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
           git config user.name 'bisastickverse-bot'
           git config user.email 'bisastickverse-bot@users.noreply.github.com'
           python -m py_compile youtube-automation/publish.py
@@ -46,6 +46,8 @@ jobs:
           fi
           python youtube-automation/publish.py
         env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
           YT_MODE: ${{ github.event_name == 'schedule' && 'public' || inputs.mode }}
           YT_DAY: ${{ inputs.day || '0' }}
           ENABLE_YOUTUBE: ${{ vars.ENABLE_YOUTUBE_PUBLISHING }}
