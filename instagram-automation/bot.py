@@ -1,6 +1,6 @@
 import os, json, time, subprocess, sys
 from pathlib import Path
-import requests
+from meta_graph import connect, verify_publishing_access
 
 queue = Path('queue.json')
 state = Path('state.json')
@@ -14,13 +14,8 @@ if os.getenv('DRY_RUN','true').lower() != 'false':
     print('Dry run:', item['id'], kind); sys.exit(0)
 if not item['url'].startswith('https://'):
     raise ValueError('A public HTTPS media URL is required')
-base = 'https://graph.instagram.com/' + os.environ['IG_API_VERSION']
-account = os.environ['IG_USER_ID']
-headers = {'Authorization': 'Bearer ' + os.environ['IG_ACCESS_TOKEN']}
-def call(method, path, **kwargs):
-    r = requests.request(method, f'{base}/{path}', headers=headers, timeout=60, **kwargs)
-    if not r.ok: raise RuntimeError(f'Instagram API HTTP {r.status_code}; inspect app permissions and media')
-    return r.json()
+account, call = connect()
+verify_publishing_access(account, call)
 def save():
     state.write_text(json.dumps(ledger, indent=2)+'\n')
     subprocess.run(['git','add',str(state)],check=True)
