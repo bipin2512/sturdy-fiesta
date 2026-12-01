@@ -32,7 +32,7 @@ jobs:
           python-version: '3.12'
       - name: Install dependencies
         run: |
-          pip install Pillow google-api-python-client google-auth requests
+          pip install Pillow numpy google-api-python-client google-auth requests
           sudo apt-get update -qq
           sudo apt-get install -y ffmpeg fonts-dejavu-core
           git config user.name 'bisastickverse-bot'
@@ -46,6 +46,7 @@ jobs:
           fi
           python youtube-automation/publish.py
         env:
+          BISA_PREMIUM_V2_APPROVED: ${{ vars.BISA_PREMIUM_V2_APPROVED }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
           YT_MODE: ${{ github.event_name == 'schedule' && 'public' || inputs.mode }}
