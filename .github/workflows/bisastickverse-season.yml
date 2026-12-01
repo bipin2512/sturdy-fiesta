@@ -31,7 +31,7 @@ jobs:
       - run: |
           sudo apt-get update -qq
           sudo apt-get install -y ffmpeg fonts-dejavu-core
-          pip install Pillow requests
+          pip install Pillow numpy requests
           git config user.name 'bisastickverse-bot'
           git config user.email 'bisastickverse-bot@users.noreply.github.com'
       - name: Validate season and Python syntax
@@ -41,6 +41,7 @@ jobs:
       - name: Render or publish next episode via Facebook Graph
         run: python instagram-automation/season.py
         env:
+          BISA_PREMIUM_V2_APPROVED: ${{ vars.BISA_PREMIUM_V2_APPROVED }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
           DAY: ${{ inputs.day || '0' }}
