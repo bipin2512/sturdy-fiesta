@@ -54,6 +54,10 @@ def frame(t,scene,phase=0,cover=False):
  text(d,'@bisastickverse',1740,38,GREEN)
  return im
 def render(t,out):
+ import os
+ if os.getenv('BISA_PREMIUM_V2_APPROVED','false') == 'true':
+  from premium.engine import render as premium_render
+  return premium_render(t,out)
  out.mkdir(parents=True,exist_ok=True); stem=t['id'];frame(t,0,cover=True).save(out/f'{stem}-cover.jpg',quality=93)
  (out/f'{stem}-caption.txt').write_text(t['caption'])
  with tempfile.TemporaryDirectory() as td:
