@@ -180,8 +180,22 @@ def render(base,out):
         a=synth(s,mp3); words=words_from_alignment(a); cues,bounds=make_cues(words,s)
         run("ffmpeg","-v","error","-y","-i",mp3,"-ar","48000","-ac","1",wav)
         with wave.open(str(wav)) as f: raw=f.getnframes()/f.getframerate()
-        duration=math.ceil(max(raw,words[-1][2]+.25)*FPS)/FPS
-        if not 30<=duration<=40: raise RuntimeError(f"Duration {duration:.2f}s outside 30–40s; review narration pace; no publishing.")
+        # Preserve all speech; gently retime audio and its exact caption timestamps.
+        original=max(raw,words[-1][2]+.25)
+        tempo=original/39.5 if original>39.5 else original/30.5 if original<30 else 1.0
+        if not .85<=tempo<=1.20:
+            raise RuntimeError(f"Narration {original:.2f}s requires excessive tempo change; review script.")
+        if tempo!=1.0:
+            adjusted=tmp/"retimed.wav"
+            run("ffmpeg","-v","error","-y","-i",wav,"-af",f"atempo={tempo:.9f}","-ar","48000","-ac","1",adjusted)
+            wav=adjusted
+            words=[(word,start/tempo,end/tempo) for word,start,end in words]
+            cues,bounds=make_cues(words,s)
+        with wave.open(str(wav)) as f: raw=f.getnframes()/f.getframerate()
+        duration=math.ceil(max(30,raw,words[-1][2]+.25)*FPS)/FPS
+        if not 30<=duration<=40:
+            raise RuntimeError(f"Adjusted duration {duration:.2f}s outside target; no publishing.")
+        print(f"Narration timing: original={original:.2f}s tempo={tempo:.4f} final={duration:.2f}s",flush=True)
         score(music,duration,bounds,s["day"])
         target=out/(stem+".mp4")
         cmd=["ffmpeg","-v","error","-y","-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}","-r",str(FPS),"-i","-","-i",str(wav),"-i",str(music),"-filter_complex","[1:a]loudnorm=I=-16:TP=-2:LRA=7,apad[v];[v][2:a]amix=inputs=2:duration=longest:normalize=0,alimiter=limit=0.84[a]","-map","0:v","-map","[a]","-vf","scale=1080:1920:flags=lanczos","-t",str(duration),"-c:v","libx264","-preset","veryfast","-crf","20","-pix_fmt","yuv420p","-c:a","aac","-b:a","192k","-ar","48000","-movflags","+faststart",str(target)]
@@ -195,7 +209,7 @@ def render(base,out):
         (out/(stem+".srt")).write_text("\n\n".join(f"{i+1}\n{ts(c[0])} --> {ts(c[1])}\n{c[2]}" for i,c in enumerate(cues))+"\n")
         (out/(stem+"-caption.txt")).write_text(base["caption"])
         frame(s,base,words,cues,bounds,0,duration).save(out/(stem+"-cover.jpg"),quality=94)
-        (out/(stem+"-report.json")).write_text(json.dumps({"day":s["day"],"duration":duration,"model":MODEL,"voice":VOICE,"aligned_words":len(words),"music":"original procedural synthesis","preview":True},indent=2))
+        (out/(stem+"-report.json")).write_text(json.dumps({"day":s["day"],"duration":duration,"model":MODEL,"voice":VOICE,"aligned_words":len(words),"original_duration":original,"tempo":tempo,"music":"original procedural synthesis","preview":True},indent=2))
         return target
 
 if __name__=="__main__":
