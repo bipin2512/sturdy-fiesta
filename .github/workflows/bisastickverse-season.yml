@@ -12,9 +12,6 @@ on:
         description: 'Publish live instead of preview'
         type: boolean
         default: false
-  push:
-    paths:
-      - '.github/workflows/bisastickverse-season.yml'
 permissions:
   contents: write
 concurrency:
@@ -33,7 +30,7 @@ jobs:
           python-version: '3.12'
       - run: |
           sudo apt-get update -qq
-          sudo apt-get install -y ffmpeg espeak fonts-dejavu-core
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
           pip install Pillow requests
           git config user.name 'bisastickverse-bot'
           git config user.email 'bisastickverse-bot@users.noreply.github.com'
@@ -44,6 +41,8 @@ jobs:
       - name: Render or publish next episode via Facebook Graph
         run: python instagram-automation/season.py
         env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
           DAY: ${{ inputs.day || '0' }}
           LIVE: ${{ vars.ENABLE_SEASON_PUBLISHING == 'true' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.publish)) && 'true' || 'false' }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
