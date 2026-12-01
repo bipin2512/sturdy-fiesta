@@ -2,6 +2,7 @@ import os,json,subprocess,sys,time,re
 from pathlib import Path
 import requests
 from render import render
+from meta_graph import connect, verify_publishing_access
 P=Path(__file__).resolve().parent
 os.chdir(P)
 episodes=json.loads(Path('episodes.json').read_text())
@@ -16,14 +17,8 @@ if not item:
 key=item['id'];out=Path('season_media' if live else 'season_preview')
 if live and key in ledger:sys.exit('Episode already recorded; inspect ledger before retrying.')
 if live:
- version=os.getenv('IG_API_VERSION','');account=os.getenv('IG_USER_ID','');token=os.getenv('IG_ACCESS_TOKEN','')
- if not (re.fullmatch(r'v\d+\.\d+',version) and account.isdigit() and token):sys.exit('Missing or invalid Instagram settings.')
- base='https://graph.instagram.com/'+version; headers={'Authorization':'Bearer '+token}
- def api(method,path,**kw):
-  r=requests.request(method,base+'/'+path,headers=headers,timeout=60,**kw)
-  if not r.ok:raise RuntimeError(f'Instagram API HTTP {r.status_code}')
-  return r.json()
- if api('GET',account,params={'fields':'username'}).get('username','').lower()!='bisastickverse':sys.exit('Wrong Instagram account; stopped.')
+ account, api = connect()
+ verify_publishing_access(account, api)
 video=render(item,out)
 if not live:sys.exit(0)
 def commit(paths,message):
