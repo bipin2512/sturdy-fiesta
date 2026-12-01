@@ -1,0 +1,46 @@
+name: BiSaStickVerse Premium V2 Preview
+on:
+  workflow_dispatch:
+    inputs:
+      day:
+        description: 'Episode number (1–30)'
+        type: number
+        default: 2
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/premium-v2-preview.yml'
+permissions:
+  contents: read
+concurrency:
+  group: premium-preview
+  cancel-in-progress: false
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install rendering dependencies
+        run: |
+          pip install Pillow numpy requests
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - name: Validate all 30 scripts and renderer
+        run: |
+          python -m py_compile instagram-automation/premium/engine.py
+          python -c "import json; a=json.load(open('instagram-automation/premium/stories.json')); b=json.load(open('instagram-automation/episodes.json')); assert len(a)==len(b)==30; assert [x['day'] for x in a]==list(range(1,31)); assert all(len(x['beats'])==4 and len(x['cards'])==3 and len(x['tags'])==4 for x in a); assert all(x['day']==y['day'] and x['title']==y['title'] for x,y in zip(a,b))"
+      - name: Render premium preview without posting
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          DAY: ${{ inputs.day || '2' }}
+        run: python instagram-automation/premium/engine.py --day "$DAY" --out premium-preview
+      - uses: actions/upload-artifact@v4
+        with:
+          name: premium-v2-preview
+          path: premium-preview/
+          if-no-files-found: error
+          retention-days: 3
