@@ -39,9 +39,9 @@ jobs:
           git config user.email 'bisastickverse-bot@users.noreply.github.com'
       - name: Validate season and Python syntax
         run: |
-          python -m py_compile instagram-automation/render.py instagram-automation/season.py
+          python -m py_compile instagram-automation/render.py instagram-automation/season.py instagram-automation/meta_graph.py
           python -c "import json; t=json.load(open('instagram-automation/episodes.json')); assert len(t)==30 and len({x['id'] for x in t})==30; assert all(len(x['storyboard'])==3 for x in t)"
-      - name: Render or publish next episode
+      - name: Render or publish next episode via Facebook Graph
         run: python instagram-automation/season.py
         env:
           DAY: ${{ inputs.day || '0' }}
