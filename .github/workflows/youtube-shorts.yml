@@ -1,0 +1,55 @@
+name: Bisastickverse YouTube Shorts
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Verify only, private test, or public upload'
+        type: choice
+        options: [verify, private, public]
+        default: verify
+      day:
+        description: '0 = next unpublished episode'
+        type: number
+        default: 0
+  schedule:
+    - cron: '15 16 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: instagram-publishing
+  cancel-in-progress: false
+jobs:
+  youtube:
+    if: github.event_name == 'workflow_dispatch' || vars.ENABLE_YOUTUBE_PUBLISHING == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: |
+          pip install Pillow google-api-python-client google-auth requests
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg espeak fonts-dejavu-core
+          git config user.name 'bisastickverse-bot'
+          git config user.email 'bisastickverse-bot@users.noreply.github.com'
+          python -m py_compile youtube-automation/publish.py
+      - name: Verify or upload Shorts
+        run: |
+          if [ "$YT_MODE" = public ] && [ "$ENABLE_YOUTUBE" != true ]; then
+            echo "Public publishing disabled in repository variables."
+            exit 1
+          fi
+          python youtube-automation/publish.py
+        env:
+          YT_MODE: ${{ github.event_name == 'schedule' && 'public' || inputs.mode }}
+          YT_DAY: ${{ inputs.day || '0' }}
+          ENABLE_YOUTUBE: ${{ vars.ENABLE_YOUTUBE_PUBLISHING }}
+          YT_CHANNEL_ID: ${{ vars.YT_CHANNEL_ID }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
