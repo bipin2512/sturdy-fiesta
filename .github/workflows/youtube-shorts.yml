@@ -38,6 +38,8 @@ jobs:
           git config user.name 'bisastickverse-bot'
           git config user.email 'bisastickverse-bot@users.noreply.github.com'
           python -m py_compile youtube-automation/publish.py
+      - name: Validate all daylight scenes
+        run: python -c "import sys; sys.path.insert(0,'instagram-automation'); from daylight.pilot import validate_all; validate_all()"
       - name: Verify or upload Shorts
         run: |
           if [ "$YT_MODE" = public ] && [ "$ENABLE_YOUTUBE" != true ]; then
@@ -46,6 +48,7 @@ jobs:
           fi
           python youtube-automation/publish.py
         env:
+          BISA_DAYLIGHT_V5: 'true'
           BISA_PREMIUM_V2_APPROVED: ${{ vars.BISA_PREMIUM_V2_APPROVED }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
