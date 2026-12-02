@@ -7,7 +7,13 @@ args=sys.argv[sys.argv.index("--")+1:]
 out=Path(args[0]).resolve(); cues=json.loads((out/"timeline.json").read_text())
 bpy.ops.wm.read_factory_settings(use_empty=True)
 scene=bpy.context.scene
-scene.render.engine='BLENDER_EEVEE_NEXT' if bpy.app.version >= (4,2,0) else 'BLENDER_EEVEE'
+scene.render.engine='CYCLES'
+scene.cycles.device='CPU'
+scene.cycles.samples=8
+scene.cycles.use_denoising=True
+scene.cycles.max_bounces=4
+scene.render.threads_mode='FIXED'
+scene.render.threads=4
 scene.render.resolution_x=540;scene.render.resolution_y=960;scene.render.resolution_percentage=100
 scene.render.fps=24;scene.frame_start=1;scene.frame_end=math.ceil(cues["duration"]*24)
 scene.world=bpy.data.worlds.new("Daylight");scene.world.color=(.45,.45,.45)
@@ -24,7 +30,7 @@ def shape(name,loc,scale,m,parent=None,cube=False):
  o=bpy.context.object;o.name=name;o.parent=parent;o.location=loc;o.scale=scale;o.data.materials.append(m)
  if cube:
   mod=o.modifiers.new("Soft corners","BEVEL");mod.width=.12;mod.segments=3
-  o.modifiers.new("Normals","WEIGHTED_NORMAL")
+  # Avoid version-dependent weighted-normal modifier.
  else:
   for p in o.data.polygons:p.use_smooth=True
  return o
