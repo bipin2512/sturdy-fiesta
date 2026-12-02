@@ -1,0 +1,36 @@
+name: BiSaStickVerse V8 Free Toolchain Check
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install free animation tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y blender ffmpeg espeak-ng unzip curl python3-pil python3-numpy
+          curl --fail --location --retry 3 https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.13.0/Rhubarb-Lip-Sync-1.13.0-Linux.zip -o /tmp/rhubarb.zip
+          unzip -q /tmp/rhubarb.zip -d /tmp/rhubarb
+          find /tmp/rhubarb -name rhubarb -type f -exec chmod +x {} \;
+      - name: Offline audio and mouth-cue smoke test
+        run: |
+          mkdir -p v8-check
+          blender --version > v8-check/blender-version.txt
+          ffmpeg -version > v8-check/ffmpeg-version.txt
+          espeak-ng --version > v8-check/espeak-version.txt
+          printf '%s\n' 'My salary arrived. But where did my money go?' > v8-check/dialogue.txt
+          espeak-ng -v en-us -s 155 -f v8-check/dialogue.txt -w v8-check/dialogue.wav
+          RHUBARB=$(find /tmp/rhubarb -name rhubarb -type f -print -quit)
+          test -n "$RHUBARB"
+          "$RHUBARB" -f json -d v8-check/dialogue.txt -o v8-check/mouth-cues.json v8-check/dialogue.wav
+          python3 -c "import json; x=json.load(open('v8-check/mouth-cues.json')); assert len(x['mouthCues'])>2"
+          blender -b --factory-startup --python-expr "import bpy; bpy.ops.object.armature_add(); assert bpy.context.object.type == 'ARMATURE'"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v8-offline-toolchain
+          path: v8-check/
+          retention-days: 7
