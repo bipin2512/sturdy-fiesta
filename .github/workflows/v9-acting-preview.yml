@@ -1,0 +1,36 @@
+name: BiSaStickVerse V9 Puppet Preview
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install offline puppet tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg espeak-ng unzip curl python3-pil python3-cairosvg fonts-dejavu-core
+          curl --fail --location --retry 3 https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.13.0/Rhubarb-Lip-Sync-1.13.0-Linux.zip -o /tmp/rhubarb.zip
+          unzip -q /tmp/rhubarb.zip -d /tmp/rhubarb
+          find /tmp/rhubarb -name rhubarb -type f -exec chmod +x {} \;
+      - name: Generate illustrated artwork and 15-second offline pilot
+        run: |
+          export RHUBARB="$(find /tmp/rhubarb -name rhubarb -type f -print -quit)"
+          test -n "$RHUBARB"
+          /usr/bin/python3 -m py_compile instagram-automation/v9/artwork.py instagram-automation/v9/preview.py
+          /usr/bin/python3 instagram-automation/v9/preview.py v9-preview
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: V9-puppet-preview
+          path: |
+            v9-preview/*.mp4
+            v9-preview/*.json
+            v9-preview/*.svg
+            v9-preview/dialogue.wav
+            v9-preview/character-assets/
+          retention-days: 7
+          if-no-files-found: error
