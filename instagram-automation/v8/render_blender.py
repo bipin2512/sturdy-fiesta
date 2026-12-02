@@ -10,7 +10,11 @@ scene=bpy.context.scene
 scene.render.engine='CYCLES'
 scene.cycles.device='CPU'
 scene.cycles.samples=8
-scene.cycles.use_denoising=True
+scene.cycles.use_denoising=False
+# Ubuntu Blender 4.0.2 may be compiled without OpenImageDenoise.
+for layer in scene.view_layers:
+    if hasattr(layer.cycles, 'use_denoising'):
+        layer.cycles.use_denoising=False
 scene.cycles.max_bounces=4
 scene.render.threads_mode='FIXED'
 scene.render.threads=4
