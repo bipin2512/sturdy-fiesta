@@ -2,5 +2,9 @@
   "pro-01": {
     "status": "published",
     "media_id": "18481062523188167"
+  },
+  "pro-02": {
+    "status": "pending_publish",
+    "container": "17936365200185557"
   }
 }
