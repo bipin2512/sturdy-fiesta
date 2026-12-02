@@ -1,0 +1,35 @@
+name: BiSaStickVerse V8 Acting Preview
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install free animation tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y blender ffmpeg espeak-ng unzip curl python3-pil python3-numpy
+          curl --fail --location --retry 3 https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.13.0/Rhubarb-Lip-Sync-1.13.0-Linux.zip -o /tmp/rhubarb.zip
+          unzip -q /tmp/rhubarb.zip -d /tmp/rhubarb
+          find /tmp/rhubarb -name rhubarb -type f -exec chmod +x {} \;
+      - name: Render offline acting sample
+        run: |
+          export RHUBARB="$(find /tmp/rhubarb -name rhubarb -type f -print -quit)"
+          test -n "$RHUBARB"
+          python3 -m py_compile instagram-automation/v8/preview.py instagram-automation/v8/render_blender.py
+          python3 instagram-automation/v8/preview.py v8-preview
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: V8-acting-preview
+          path: |
+            v8-preview/*.mp4
+            v8-preview/*.json
+            v8-preview/*.blend
+            v8-preview/dialogue.wav
+          if-no-files-found: error
+          retention-days: 7
