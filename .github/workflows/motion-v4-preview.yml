@@ -1,0 +1,58 @@
+name: BiSaStickVerse V4 Motion Preview
+on:
+  workflow_dispatch:
+    inputs:
+      day:
+        description: 'Episode slot 1–30'
+        type: number
+        default: 2
+      dynamic:
+        description: 'Use fresh official market research instead of fixed pilot story'
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/motion-v4-preview.yml'
+permissions:
+  contents: read
+concurrency:
+  group: motion-v4-preview
+  cancel-in-progress: false
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: |
+          pip install Pillow numpy requests
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - name: Validate every character scene before spending credits
+        run: |
+          python -m compileall -q instagram-automation/motion instagram-automation/premium
+          python instagram-automation/motion/pilot.py --validate
+      - name: Generate non-publishing pilot
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          DAY: ${{ inputs.day || '2' }}
+          DYNAMIC: ${{ inputs.dynamic && 'true' || 'false' }}
+        run: |
+          mkdir -p motion-preview
+          if [ "$DYNAMIC" = true ]; then
+            python instagram-automation/motion/pilot.py --day "$DAY" --dynamic --out motion-preview
+          else
+            python instagram-automation/motion/pilot.py --day "$DAY" --out motion-preview
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: motion-v4-preview
+          path: motion-preview/
+          retention-days: 3
+          if-no-files-found: ignore
