@@ -1,0 +1,1412 @@
+[
+  {
+    "day": 1,
+    "title": "Meet the Stickverse",
+    "beats": [
+      "Ever wish money came with an instruction manual? Bisa did too, until he met three very different friends.",
+      "Sam spends first and thinks later. Bipin explains the numbers, while Sana asks the questions we all have. Bisa brings their lessons back to everyday life.",
+      "Together they tackle bills, savings, business and investing without pretending money is magic. Each story gives you one idea to explore.",
+      "Ready for a smarter money journey? Learn smarter. Think bigger. BiSaStickVerse."
+    ],
+    "cards": [
+      "BISA + FRIENDS",
+      "MONEY STORIES",
+      "ONE LESSON AT A TIME"
+    ],
+    "tags": [
+      "[curious]",
+      "[dramatic]",
+      "[confident]",
+      "[inspiring]"
+    ],
+    "scenes": [
+      {
+        "actor": "Bisa",
+        "gesture": "walk",
+        "prop": "team",
+        "partner": "Sana"
+      },
+      {
+        "actor": "Sana",
+        "gesture": "celebrate",
+        "prop": "team",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "point",
+        "prop": "team",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Sam",
+        "gesture": "wave",
+        "prop": "team",
+        "partner": null
+      }
+    ]
+  },
+  {
+    "day": 2,
+    "title": "Payday vs. bills",
+    "beats": [
+      "Ever noticed how rich you feel on payday? Sam sees his salary arrive and starts planning a shopping spree.",
+      "Then rent knocks. The credit card follows. Suddenly his balance looks nothing like it did this morning. Sound familiar?",
+      "Bisa opens a budget. Essentials first, a realistic savings amount next, and spending with what remains. The plan can change when life changes.",
+      "Give every dirham a purpose before it disappears. Learn smarter. Think bigger. BiSaStickVerse."
+    ],
+    "cards": [
+      "PAYDAY!",
+      "RENT • BILLS • DEBT",
+      "PLAN BEFORE SPENDING"
+    ],
+    "tags": [
+      "[curious]",
+      "[dramatic]",
+      "[confident]",
+      "[inspiring]"
+    ],
+    "scenes": [
+      {
+        "actor": "Sam",
+        "gesture": "celebrate",
+        "prop": "wallet",
+        "partner": null
+      },
+      {
+        "actor": "Sam",
+        "gesture": "shock",
+        "prop": "wallet",
+        "partner": null
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "explain",
+        "prop": "wallet",
+        "partner": "Sam"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "thumbs",
+        "prop": "wallet",
+        "partner": "Sam"
+      }
+    ]
+  },
+  {
+    "day": 3,
+    "title": "The Bitcoin mystery",
+    "beats": [
+      "Imagine publishing an idea that changes finance, then disappearing from public view. That is the mystery Bipin wants to explore.",
+      "In two thousand eight, someone using the name Satoshi Nakamoto published the Bitcoin proposal. The network began operating in two thousand nine.",
+      "Bitcoin lets participants transfer value using a shared ledger rather than a single central operator. Its price can swing sharply, and Satoshi's identity remains unconfirmed.",
+      "Technology is fascinating, but curiosity is not a reason to ignore risk. Learn smarter. Think bigger."
+    ],
+    "cards": [
+      "2008 • WHITE PAPER",
+      "2009 • NETWORK",
+      "VOLATILITY IS REAL"
+    ],
+    "tags": [
+      "[curious]",
+      "[dramatic]",
+      "[confident]",
+      "[inspiring]"
+    ],
+    "scenes": [
+      {
+        "actor": "Sana",
+        "gesture": "think",
+        "prop": "timeline",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "point",
+        "prop": "timeline",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "explain",
+        "prop": "timeline",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "wave",
+        "prop": "timeline",
+        "partner": null
+      }
+    ]
+  },
+  {
+    "day": 4,
+    "title": "Emergency savings",
+    "beats": [
+      "Bisa is driving to work when his car makes a terrible noise. One repair bill suddenly threatens his entire monthly budget.",
+      "Without spare cash, he may have to borrow or delay something important. Bipin suggests creating a separate emergency savings pot.",
+      "Start with an amount that fits your income. Build it gradually and keep it accessible for genuine surprises, not ordinary shopping.",
+      "A buffer cannot prevent emergencies, but it can give you more choices. Learn smarter. Think bigger."
+    ],
+    "cards": [
+      "UNEXPECTED REPAIR",
+      "CASH BUFFER",
+      "BUILD GRADUALLY"
+    ],
+    "tags": [
+      "[curious]",
+      "[dramatic]",
+      "[confident]",
+      "[inspiring]"
+    ],
+    "scenes": [
+      {
+        "actor": "Sam",
+        "gesture": "shock",
+        "prop": "repair",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "think",
+        "prop": "repair",
+        "partner": "Sana"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "explain",
+        "prop": "repair",
+        "partner": "Sana"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "thumbs",
+        "prop": "repair",
+        "partner": null
+      }
+    ]
+  },
+  {
+    "day": 5,
+    "title": "Subscription monster",
+    "beats": [
+      "Sam thinks one tiny subscription cannot hurt. Then another arrives, and another, until his bank statement looks like a shopping list.",
+      "Imagine five subscriptions costing twenty dirhams each. That is one hundred every month, or twelve hundred over a year, before any price increases.",
+      "He checks which services he actually uses, cancels the unnecessary ones, and puts reminders before renewal dates. Small charges deserve attention too.",
+      "What recurring payment would you review today? Learn smarter. Think bigger."
+    ],
+    "cards": [
+      "5 × AED 20",
+      "AED 100 / MONTH",
+      "REVIEW RENEWALS"
+    ],
+    "tags": [
+      "[curious]",
+      "[dramatic]",
+      "[confident]",
+      "[inspiring]"
+    ],
+    "scenes": [
+      {
+        "actor": "Sam",
+        "gesture": "tap",
+        "prop": "phone",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Sam",
+        "gesture": "shock",
+        "prop": "phone",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Sana",
+        "gesture": "count",
+        "prop": "phone",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "thumbs",
+        "prop": "phone",
+        "partner": null
+      }
+    ]
+  },
+  {
+    "day": 6,
+    "title": "Inflation explained",
+    "beats": [
+      "Bisa takes the same fifty dirhams to the supermarket, but this time his shopping basket looks surprisingly empty.",
+      "Bipin explains inflation: when the general level of prices rises, the same amount of money buys less. Individual prices can move differently.",
+      "Imagine groceries that cost fifty last year now cost fifty five. Your money has not disappeared, but its purchasing power for those groceries has fallen.",
+      "Understanding prices helps you plan a realistic budget. Learn smarter. Think bigger."
+    ],
+    "cards": [
+      "AED 50 → 55",
+      "LESS PURCHASING POWER",
+      "UPDATE YOUR BUDGET"
+    ],
+    "tags": [
+      "[curious]",
+      "[dramatic]",
+      "[confident]",
+      "[inspiring]"
+    ],
+    "scenes": [
+      {
+        "actor": "Sana",
+        "gesture": "think",
+        "prop": "basket",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "point",
+        "prop": "basket",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "count",
+        "prop": "basket",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "thumbs",
+        "prop": "basket",
+        "partner": null
+      }
+    ]
+  },
+  {
+    "day": 7,
+    "title": "Gold versus Bitcoin",
+    "beats": [
+      "Bipin puts a gold bar and a Bitcoin symbol on opposite sides of a scale. Which one is the better store of value?",
+      "Gold has a long physical history. Bitcoin is a digital asset with a much shorter track record. Both can gain or lose value.",
+      "Their markets, custody requirements and risks differ. A price chart alone cannot tell you which asset fits a person's goals, finances or tolerance for losses.",
+      "Compare the risks, not just the excitement. Learn smarter. Think bigger."
+    ],
+    "cards": [
+      "GOLD VS BITCOIN",
+      "DIFFERENT RISKS",
+      "NO GUARANTEED RETURNS"
+    ],
+    "tags": [
+      "[curious]",
+      "[dramatic]",
+      "[confident]",
+      "[inspiring]"
+    ],
+    "scenes": [
+      {
+        "actor": "Bisa",
+        "gesture": "point",
+        "prop": "scale",
+        "partner": "Sana"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "compare",
+        "prop": "scale",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "explain",
+        "prop": "scale",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "wave",
+        "prop": "scale",
+        "partner": null
+      }
+    ]
+  },
+  {
+    "day": 8,
+    "title": "The impulse purchase",
+    "beats": [
+      "Sam sees a shiny new gadget with a countdown timer. His finger is already hovering over the buy button.",
+      "But he remembers that yesterday he did not even want this thing. The deadline makes the decision feel urgent, even though the purchase is optional.",
+      "He closes the app, checks his budget and waits a day. If he still wants it and can afford it, he can decide with a clearer head.",
+      "A pause can be more powerful than a discount. Learn smarter. Think bigger."
+    ],
+    "cards": [
+      "BUY NOW?",
+      "WAIT A DAY",
+      "CHECK YOUR BUDGET"
+    ],
+    "tags": [
+      "[curious]",
+      "[dramatic]",
+      "[confident]",
+      "[inspiring]"
+    ],
+    "scenes": [
+      {
+        "actor": "Sam",
+        "gesture": "tap",
+        "prop": "phone",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Sam",
+        "gesture": "shock",
+        "prop": "phone",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Sana",
+        "gesture": "stop",
+        "prop": "phone",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "thumbs",
+        "prop": "phone",
+        "partner": null
+      }
+    ]
+  },
+  {
+    "day": 9,
+    "title": "Compound interest",
+    "beats": [
+      "Bipin rolls a tiny snowball down a hill. As it grows, Bisa realizes why time can matter so much in finance.",
+      "Suppose one hundred earns ten percent in a year. That becomes one hundred ten. If the same return happens again, it becomes one hundred twenty one.",
+      "The extra growth comes from earning on previous gains too. This is a simplified illustration, not a promise of returns. Actual investments fluctuate and fees matter.",
+      "Understand compounding before chasing quick profits. Learn smarter. Think bigger."
+    ],
+    "cards": [
+      "100 → 110",
+      "110 → 121",
+      "TIME + COMPOUNDING"
+    ],
+    "tags": [
+      "[curious]",
+      "[dramatic]",
+      "[confident]",
+      "[inspiring]"
+    ],
+    "scenes": [
+      {
+        "actor": "Bipin",
+        "gesture": "walk",
+        "prop": "growth",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "count",
+        "prop": "growth",
+        "partner": "Sana"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "explain",
+        "prop": "growth",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "wave",
+        "prop": "growth",
+        "partner": null
+      }
+    ]
+  },
+  {
+    "day": 10,
+    "title": "Revenue is not profit",
+    "beats": [
+      "Bisa sells lemonade and sees two hundred dirhams in his cash box. He thinks his business has made two hundred in profit.",
+      "Then he counts lemons, cups, ice and other expenses. Suppose those costs add up to one hundred twenty. His profit is only eighty.",
+      "Revenue measures sales earned. Profit is what remains after relevant expenses. A busy business can still struggle if its costs are too high.",
+      "Next time you see big sales numbers, ask about costs. Learn smarter. Think bigger."
+    ],
+    "cards": [
+      "REVENUE: 200",
+      "COSTS: 120",
+      "PROFIT: 80"
+    ],
+    "tags": [
+      "[curious]",
+      "[dramatic]",
+      "[confident]",
+      "[inspiring]"
+    ],
+    "scenes": [
+      {
+        "actor": "Bisa",
+        "gesture": "celebrate",
+        "prop": "calculator",
+        "partner": "Sana"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "count",
+        "prop": "calculator",
+        "partner": "Sana"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "explain",
+        "prop": "calculator",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "thumbs",
+        "prop": "calculator",
+        "partner": null
+      }
+    ]
+  },
+  {
+    "day": 11,
+    "title": "Minimum payment trap",
+    "beats": [
+      "Sam opens his credit card statement and smiles. The minimum payment looks so small that he thinks the debt is under control.",
+      "Bipin points at the remaining balance. Depending on the card terms, interest can keep accumulating when the full balance is not paid.",
+      "Paying only the minimum can extend repayment and increase total interest. Check the interest rate, repayment illustration and what fits your essential expenses.",
+      "A small monthly payment does not always mean a small debt. Learn smarter. Think bigger."
+    ],
+    "cards": [
+      "MINIMUM PAYMENT",
+      "BALANCE + INTEREST",
+      "CHECK TOTAL COST"
+    ],
+    "tags": [
+      "[curious]",
+      "[dramatic]",
+      "[confident]",
+      "[inspiring]"
+    ],
+    "scenes": [
+      {
+        "actor": "Sam",
+        "gesture": "celebrate",
+        "prop": "debt",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "shock",
+        "prop": "debt",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "point",
+        "prop": "debt",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "thumbs",
+        "prop": "debt",
+        "partner": null
+      }
+    ]
+  },
+  {
+    "day": 12,
+    "title": "Diversification",
+    "beats": [
+      "Bisa carries every egg he owns in one basket. One stumble, and suddenly his entire breakfast is at risk.",
+      "Bipin suggests several baskets. In investing, diversification means spreading exposure across different assets or investments rather than depending on one holding.",
+      "It can reduce concentration risk, but it cannot eliminate market losses. Holdings can fall together, and different funds may own many of the same assets.",
+      "Look beyond the number of investments to what you actually own. Learn smarter. Think bigger."
+    ],
+    "cards": [
+      "ONE BASKET",
+      "SPREAD EXPOSURE",
+      "RISK STILL EXISTS"
+    ],
+    "tags": [
+      "[curious]",
+      "[dramatic]",
+      "[confident]",
+      "[inspiring]"
+    ],
+    "scenes": [
+      {
+        "actor": "Sana",
+        "gesture": "shock",
+        "prop": "basket",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "compare",
+        "prop": "basket",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "explain",
+        "prop": "basket",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "wave",
+        "prop": "basket",
+        "partner": null
+      }
+    ]
+  },
+  {
+    "day": 13,
+    "title": "Why oil prices move",
+    "beats": [
+      "Bipin watches oil prices jump and asks why a barrel can become more expensive without changing its physical contents.",
+      "Imagine demand rising while producers cannot quickly supply more oil. That imbalance can push prices higher. An unexpected supply increase can have the opposite effect.",
+      "But expectations, inventories, transportation and global events matter too. A headline about one factor rarely explains every market move.",
+      "Understand the forces before assuming the next price direction. Learn smarter. Think bigger."
+    ],
+    "cards": [
+      "SUPPLY",
+      "DEMAND",
+      "EXPECTATIONS"
+    ],
+    "tags": [
+      "[curious]",
+      "[dramatic]",
+      "[confident]",
+      "[inspiring]"
+    ],
+    "scenes": [
+      {
+        "actor": "Bipin",
+        "gesture": "point",
+        "prop": "oil",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Sana",
+        "gesture": "think",
+        "prop": "oil",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "explain",
+        "prop": "oil",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "wave",
+        "prop": "oil",
+        "partner": null
+      }
+    ]
+  },
+  {
+    "day": 14,
+    "title": "The first money goal",
+    "beats": [
+      "Bisa wants a holiday, a new phone and a bigger savings balance. With no clear priority, every purchase competes with every goal.",
+      "Bipin suggests choosing one specific target. Suppose Bisa wants to set aside six hundred dirhams over six months. That is one hundred per month.",
+      "He checks whether the amount fits his budget and adjusts the timeline if necessary. Tracking a small, realistic target makes progress visible.",
+      "A clear goal is easier to work toward than a vague wish. Learn smarter. Think bigger."
+    ],
+    "cards": [
+      "GOAL: AED 600",
+      "6 MONTHS",
+      "AED 100 / MONTH"
+    ],
+    "tags": [
+      "[curious]",
+      "[dramatic]",
+      "[confident]",
+      "[inspiring]"
+    ],
+    "scenes": [
+      {
+        "actor": "Sana",
+        "gesture": "think",
+        "prop": "goal",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "count",
+        "prop": "goal",
+        "partner": "Sana"
+      },
+      {
+        "actor": "Sana",
+        "gesture": "point",
+        "prop": "goal",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "thumbs",
+        "prop": "goal",
+        "partner": null
+      }
+    ]
+  },
+  {
+    "day": 15,
+    "title": "Lifestyle inflation",
+    "beats": [
+      "Sam gets a salary raise and celebrates. Within weeks his meals, gadgets and weekend plans all become more expensive.",
+      "His income increased, but his savings did not. This is often called lifestyle inflation: spending rises as earnings rise, leaving little extra room.",
+      "Bisa suggests deciding in advance how much of a future raise could go toward savings, debts or important goals, while still allowing some enjoyment.",
+      "A bigger income is an opportunity, not an automatic financial improvement. Learn smarter. Think bigger."
+    ],
+    "cards": [
+      "SALARY ↑",
+      "SPENDING ↑",
+      "PLAN THE DIFFERENCE"
+    ],
+    "tags": [
+      "[curious]",
+      "[dramatic]",
+      "[confident]",
+      "[inspiring]"
+    ],
+    "scenes": [
+      {
+        "actor": "Sam",
+        "gesture": "celebrate",
+        "prop": "wallet",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Sam",
+        "gesture": "shock",
+        "prop": "wallet",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "explain",
+        "prop": "wallet",
+        "partner": "Sana"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "thumbs",
+        "prop": "wallet",
+        "partner": null
+      }
+    ]
+  },
+  {
+    "day": 16,
+    "title": "What is an ETF?",
+    "beats": [
+      "Bipin walks into a fruit shop and offers Bisa a basket instead of choosing just one apple. That is a useful way to imagine some ETFs.",
+      "An exchange traded fund holds assets and trades on an exchange. Some track broad indexes, while others focus on particular sectors or strategies.",
+      "The contents, fees and risks vary. Some are highly concentrated, and the market price can fall. Read what a fund actually holds before evaluating it.",
+      "A basket is useful only when you understand what is inside. Learn smarter. Think bigger."
+    ],
+    "cards": [
+      "EXCHANGE TRADED FUND",
+      "CHECK HOLDINGS",
+      "FEES + RISK"
+    ],
+    "tags": [
+      "[curious]",
+      "[dramatic]",
+      "[confident]",
+      "[inspiring]"
+    ],
+    "scenes": [
+      {
+        "actor": "Sana",
+        "gesture": "think",
+        "prop": "basket",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "compare",
+        "prop": "basket",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "explain",
+        "prop": "basket",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "wave",
+        "prop": "basket",
+        "partner": null
+      }
+    ]
+  },
+  {
+    "day": 17,
+    "title": "Cash flow matters",
+    "beats": [
+      "Bisa celebrates a big order for his business. Then his supplier asks for payment today, while his customer will pay next month.",
+      "The sales look impressive, but the bank balance is not ready for the bill. This is a cash flow problem, not necessarily a lack of sales.",
+      "Tracking when money comes in and goes out helps a business anticipate shortfalls. Payment terms, reserves and expenses all affect the timing.",
+      "Profit matters, but cash must be available when payments are due. Learn smarter. Think bigger."
+    ],
+    "cards": [
+      "SALES TODAY",
+      "CASH NEXT MONTH",
+      "PAYMENTS DUE NOW"
+    ],
+    "tags": [
+      "[curious]",
+      "[dramatic]",
+      "[confident]",
+      "[inspiring]"
+    ],
+    "scenes": [
+      {
+        "actor": "Bisa",
+        "gesture": "celebrate",
+        "prop": "calendar",
+        "partner": "Sana"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "shock",
+        "prop": "calendar",
+        "partner": "Sana"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "count",
+        "prop": "calendar",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "thumbs",
+        "prop": "calendar",
+        "partner": null
+      }
+    ]
+  },
+  {
+    "day": 18,
+    "title": "Why rates matter",
+    "beats": [
+      "Bipin sees a central bank move its interest rate and wonders why investors and borrowers suddenly pay attention.",
+      "Policy rates can influence the cost of borrowing and the return on some savings products. The effects vary across lenders, economies and time.",
+      "Higher borrowing costs may discourage some spending or investment. But existing fixed rate loans, inflation and market expectations can complicate the picture.",
+      "One rate headline is the beginning of the story, not the whole explanation. Learn smarter. Think bigger."
+    ],
+    "cards": [
+      "POLICY RATES",
+      "BORROWING COSTS",
+      "EFFECTS VARY"
+    ],
+    "tags": [
+      "[curious]",
+      "[dramatic]",
+      "[confident]",
+      "[inspiring]"
+    ],
+    "scenes": [
+      {
+        "actor": "Bipin",
+        "gesture": "point",
+        "prop": "dial",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Sana",
+        "gesture": "think",
+        "prop": "dial",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "explain",
+        "prop": "dial",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "wave",
+        "prop": "dial",
+        "partner": null
+      }
+    ]
+  },
+  {
+    "day": 19,
+    "title": "Needs versus wants",
+    "beats": [
+      "Sam puts designer shoes and groceries in the same shopping cart. Both feel important, especially when the shoes are on sale.",
+      "Bisa asks what happens if one purchase is delayed. Food, shelter and basic transport often need priority, while optional purchases can usually wait.",
+      "The distinction depends on personal circumstances. A budget can cover essentials and intentionally make room for enjoyment without pretending every want is a need.",
+      "Spend with a purpose, not just a label. Learn smarter. Think bigger."
+    ],
+    "cards": [
+      "NEEDS",
+      "WANTS",
+      "MAKE ROOM INTENTIONALLY"
+    ],
+    "tags": [
+      "[curious]",
+      "[dramatic]",
+      "[confident]",
+      "[inspiring]"
+    ],
+    "scenes": [
+      {
+        "actor": "Sam",
+        "gesture": "compare",
+        "prop": "basket",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Sana",
+        "gesture": "think",
+        "prop": "basket",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Sana",
+        "gesture": "point",
+        "prop": "basket",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "thumbs",
+        "prop": "basket",
+        "partner": null
+      }
+    ]
+  },
+  {
+    "day": 20,
+    "title": "Currency exchange",
+    "beats": [
+      "Bisa sends money home and notices two transfer apps quote different amounts, even though the advertised fee looks almost identical.",
+      "Bipin explains that exchange rates and fees both affect the final amount. A low visible fee can be offset by a less favorable conversion rate.",
+      "Compare the amount the recipient actually receives, the delivery time and any additional charges. Make sure the provider is trustworthy and suitable for your needs.",
+      "The final amount tells a more useful story than the headline fee. Learn smarter. Think bigger."
+    ],
+    "cards": [
+      "EXCHANGE RATE",
+      "TRANSFER FEES",
+      "COMPARE AMOUNT RECEIVED"
+    ],
+    "tags": [
+      "[curious]",
+      "[dramatic]",
+      "[confident]",
+      "[inspiring]"
+    ],
+    "scenes": [
+      {
+        "actor": "Sana",
+        "gesture": "tap",
+        "prop": "exchange",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "compare",
+        "prop": "exchange",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "count",
+        "prop": "exchange",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "wave",
+        "prop": "exchange",
+        "partner": null
+      }
+    ]
+  },
+  {
+    "day": 21,
+    "title": "Market panic",
+    "beats": [
+      "A red market chart appears on Bipin's phone. His friend wants to react immediately, before even finding out what happened.",
+      "Bipin reminds him that a falling price is information, but it does not by itself explain an investment's value or future returns.",
+      "Check the news source, the reason for the move, your exposure and the risk involved. Markets can keep falling, and impulsive decisions can have consequences.",
+      "A calm process is not a guarantee, but it can improve your questions. Learn smarter. Think bigger."
+    ],
+    "cards": [
+      "RED CHART",
+      "CHECK THE FACTS",
+      "REVIEW EXPOSURE"
+    ],
+    "tags": [
+      "[curious]",
+      "[dramatic]",
+      "[confident]",
+      "[inspiring]"
+    ],
+    "scenes": [
+      {
+        "actor": "Sam",
+        "gesture": "shock",
+        "prop": "chart",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "stop",
+        "prop": "chart",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "explain",
+        "prop": "chart",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "wave",
+        "prop": "chart",
+        "partner": null
+      }
+    ]
+  },
+  {
+    "day": 22,
+    "title": "Small habits",
+    "beats": [
+      "Bisa decides Monday will change everything. New budget, new workout, new savings goal. By Wednesday, the whole routine feels overwhelming.",
+      "Bipin suggests a much smaller experiment: review spending for five minutes at a regular time each week. Choose a habit that fits real life.",
+      "A repeatable action creates opportunities to notice patterns and make adjustments. Missing a day does not mean the entire plan has failed.",
+      "Progress often comes from consistency rather than dramatic promises. Learn smarter. Think bigger."
+    ],
+    "cards": [
+      "START SMALL",
+      "REPEAT WEEKLY",
+      "ADJUST AND CONTINUE"
+    ],
+    "tags": [
+      "[curious]",
+      "[dramatic]",
+      "[confident]",
+      "[inspiring]"
+    ],
+    "scenes": [
+      {
+        "actor": "Bisa",
+        "gesture": "walk",
+        "prop": "calendar",
+        "partner": "Sana"
+      },
+      {
+        "actor": "Sana",
+        "gesture": "think",
+        "prop": "calendar",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Sana",
+        "gesture": "count",
+        "prop": "calendar",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "thumbs",
+        "prop": "calendar",
+        "partner": null
+      }
+    ]
+  },
+  {
+    "day": 23,
+    "title": "The sale illusion",
+    "beats": [
+      "Sam sees a sign saying fifty percent off and buys a two hundred dirham gadget for one hundred. He announces that he saved money.",
+      "Bisa asks a simple question: were you going to buy it before seeing the sale? If not, your bank balance is still one hundred lower.",
+      "A discount can be useful for something you already need or planned to buy. But the original price does not make an unnecessary purchase free.",
+      "Compare the cost with your priorities, not just the crossed out price. Learn smarter. Think bigger."
+    ],
+    "cards": [
+      "AED 200 → 100",
+      "STILL SPENT AED 100",
+      "CHECK YOUR PRIORITIES"
+    ],
+    "tags": [
+      "[curious]",
+      "[dramatic]",
+      "[confident]",
+      "[inspiring]"
+    ],
+    "scenes": [
+      {
+        "actor": "Sam",
+        "gesture": "celebrate",
+        "prop": "sale",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Sam",
+        "gesture": "shock",
+        "prop": "sale",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "stop",
+        "prop": "sale",
+        "partner": "Sana"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "thumbs",
+        "prop": "sale",
+        "partner": null
+      }
+    ]
+  },
+  {
+    "day": 24,
+    "title": "Risk and reward",
+    "beats": [
+      "Bisa asks Bipin for an investment with enormous returns and absolutely no possibility of losing money. Bipin raises an eyebrow.",
+      "Higher potential returns can come with greater uncertainty, including the possibility of substantial losses. Risk also includes liquidity, concentration and the time you can wait.",
+      "Instead of focusing only on the best possible outcome, examine what could go wrong and whether the investment fits your circumstances. No return is certain.",
+      "Understanding downside is part of understanding opportunity. Learn smarter. Think bigger."
+    ],
+    "cards": [
+      "POTENTIAL RETURN",
+      "POSSIBLE LOSS",
+      "NO GUARANTEES"
+    ],
+    "tags": [
+      "[curious]",
+      "[dramatic]",
+      "[confident]",
+      "[inspiring]"
+    ],
+    "scenes": [
+      {
+        "actor": "Bisa",
+        "gesture": "think",
+        "prop": "scale",
+        "partner": "Sana"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "compare",
+        "prop": "scale",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "stop",
+        "prop": "scale",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "wave",
+        "prop": "scale",
+        "partner": null
+      }
+    ]
+  },
+  {
+    "day": 25,
+    "title": "Break-even explained",
+    "beats": [
+      "Bisa opens a lemonade stand with fixed costs of one hundred dirhams. Each cup sells for five and costs three to make.",
+      "That leaves two dirhams per cup to cover the fixed costs. Divide one hundred by two, and the stand needs fifty cups to break even.",
+      "At that point, the revenue covers these assumed costs, with neither profit nor loss. Real businesses must also account for other relevant expenses and changing prices.",
+      "Know the numbers before celebrating a crowded shop. Learn smarter. Think bigger."
+    ],
+    "cards": [
+      "FIXED COST: 100",
+      "5 − 3 = 2",
+      "BREAK-EVEN: 50 CUPS"
+    ],
+    "tags": [
+      "[curious]",
+      "[dramatic]",
+      "[confident]",
+      "[inspiring]"
+    ],
+    "scenes": [
+      {
+        "actor": "Bisa",
+        "gesture": "walk",
+        "prop": "calculator",
+        "partner": "Sana"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "count",
+        "prop": "calculator",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "explain",
+        "prop": "calculator",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "thumbs",
+        "prop": "calculator",
+        "partner": null
+      }
+    ]
+  },
+  {
+    "day": 26,
+    "title": "The market headline test",
+    "beats": [
+      "Bipin receives a dramatic market headline saying everything is about to change. Before sharing it, he notices the article is actually old.",
+      "He checks three things: the publication date, the original source and the context behind the claim. Then he looks for corroborating information.",
+      "A headline might describe a forecast, an opinion or a past event rather than an established fact. Financial decisions deserve more than a catchy notification.",
+      "Pause before sharing. Verify before reacting. Learn smarter. Think bigger."
+    ],
+    "cards": [
+      "CHECK THE DATE",
+      "ORIGINAL SOURCE",
+      "FACT OR FORECAST?"
+    ],
+    "tags": [
+      "[curious]",
+      "[dramatic]",
+      "[confident]",
+      "[inspiring]"
+    ],
+    "scenes": [
+      {
+        "actor": "Sana",
+        "gesture": "tap",
+        "prop": "phone",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Sana",
+        "gesture": "think",
+        "prop": "phone",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "stop",
+        "prop": "phone",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "wave",
+        "prop": "phone",
+        "partner": null
+      }
+    ]
+  },
+  {
+    "day": 27,
+    "title": "The instant millionaire pitch",
+    "beats": [
+      "A stranger messages Sam with an incredible offer: huge guaranteed profits, but only if he sends money before midnight.",
+      "Bisa spots the warning signs. Promises of guaranteed high returns, pressure to act quickly and requests for money are reasons to investigate carefully.",
+      "Check the provider through relevant official registers where appropriate. Never share passwords or verification codes. If something feels suspicious, stop and seek reliable help.",
+      "Missing a supposed opportunity is better than rushing into a possible scam. Learn smarter. Think bigger."
+    ],
+    "cards": [
+      "GUARANTEED PROFITS?",
+      "PRESSURE TO ACT",
+      "VERIFY FIRST"
+    ],
+    "tags": [
+      "[curious]",
+      "[dramatic]",
+      "[confident]",
+      "[inspiring]"
+    ],
+    "scenes": [
+      {
+        "actor": "Sam",
+        "gesture": "celebrate",
+        "prop": "warning",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "stop",
+        "prop": "warning",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "explain",
+        "prop": "warning",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "thumbs",
+        "prop": "warning",
+        "partner": null
+      }
+    ]
+  },
+  {
+    "day": 28,
+    "title": "Debt costs",
+    "beats": [
+      "Bipin shows Bisa two loan offers with the same monthly installment. Bisa assumes they must cost exactly the same.",
+      "But the repayment periods and fees differ. A longer loan can have a smaller or similar monthly payment while costing more in total.",
+      "Compare the interest terms, fees, total repayment and penalties, if any. Consider whether repayments fit your budget under less favorable circumstances too.",
+      "A monthly number is only one piece of the borrowing decision. Learn smarter. Think bigger."
+    ],
+    "cards": [
+      "MONTHLY PAYMENT",
+      "INTEREST + FEES",
+      "TOTAL REPAYMENT"
+    ],
+    "tags": [
+      "[curious]",
+      "[dramatic]",
+      "[confident]",
+      "[inspiring]"
+    ],
+    "scenes": [
+      {
+        "actor": "Sam",
+        "gesture": "think",
+        "prop": "debt",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "compare",
+        "prop": "debt",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "count",
+        "prop": "debt",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "wave",
+        "prop": "debt",
+        "partner": null
+      }
+    ]
+  },
+  {
+    "day": 29,
+    "title": "The monthly checkup",
+    "beats": [
+      "Bisa opens his notebook at the end of the month and realizes he cannot remember where half his money went.",
+      "Instead of guessing, he reviews spending categories, savings progress and outstanding debts. He notices one expense increased and one goal is falling behind.",
+      "He picks a realistic adjustment for next month and records it. The purpose is to learn from the numbers, not to punish himself for every purchase.",
+      "Make a regular money checkup part of your routine. Learn smarter. Think bigger."
+    ],
+    "cards": [
+      "REVIEW SPENDING",
+      "TRACK SAVINGS + DEBT",
+      "ONE ADJUSTMENT"
+    ],
+    "tags": [
+      "[curious]",
+      "[dramatic]",
+      "[confident]",
+      "[inspiring]"
+    ],
+    "scenes": [
+      {
+        "actor": "Sana",
+        "gesture": "tap",
+        "prop": "goal",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Sana",
+        "gesture": "count",
+        "prop": "goal",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "point",
+        "prop": "goal",
+        "partner": "Sana"
+      },
+      {
+        "actor": "Bisa",
+        "gesture": "thumbs",
+        "prop": "goal",
+        "partner": null
+      }
+    ]
+  },
+  {
+    "day": 30,
+    "title": "Thirty days of money stories",
+    "beats": [
+      "Thirty lessons ago, Bisa thought finance was a collection of confusing numbers. Now the whole Stickverse has something to celebrate.",
+      "Sam learned to pause before shopping. Bipin explained budgeting and risk. Sana asked better questions about money and markets.",
+      "The next step is to apply the lessons that fit your life, keep learning, and ask better questions before important decisions. Financial skills develop over time.",
+      "Which character should return next? Learn smarter. Think bigger. BiSaStickVerse."
+    ],
+    "cards": [
+      "30 MONEY STORIES",
+      "KEEP PRACTICING",
+      "YOUR NEXT CHAPTER"
+    ],
+    "tags": [
+      "[curious]",
+      "[dramatic]",
+      "[confident]",
+      "[inspiring]"
+    ],
+    "scenes": [
+      {
+        "actor": "Bisa",
+        "gesture": "celebrate",
+        "prop": "team",
+        "partner": "Sana"
+      },
+      {
+        "actor": "Sana",
+        "gesture": "wave",
+        "prop": "team",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Bipin",
+        "gesture": "explain",
+        "prop": "team",
+        "partner": "Bisa"
+      },
+      {
+        "actor": "Sam",
+        "gesture": "celebrate",
+        "prop": "team",
+        "partner": null
+      }
+    ]
+  }
+]
