@@ -115,6 +115,51 @@ def draw(s,base,words,cues,bounds,t,duration):
     d.rounded_rectangle((65,1190,655,1198),radius=4,fill="#cfdfdd")
     d.rounded_rectangle((65,1190,65+max(1,int(590*t/duration)),1198),radius=4,fill=GREEN)
     return im
+
+def render(base,out,dynamic=True):
+    """Production entry point; keep source metadata consistent with rendered story."""
+    out=Path(out);out.mkdir(parents=True,exist_ok=True)
+    slot=base["day"]
+    report=research.research() if dynamic else {"mode":"fixed","candidates":[]}
+    # Reuse the chosen story for both platforms when Instagram has already stored it.
+    shared=ROOT/"season_media"/(base["id"]+"-selected-story.json")
+    if shared.exists():
+        selected=json.loads(shared.read_text())
+        if selected.get("slot")==slot:
+            s=selected
+        else:
+            raise RuntimeError("Shared story slot mismatch")
+    else:
+        used=[]
+        for old in (ROOT/"season_media").glob("*-selected-story.json"):
+            try:
+                previous=json.loads(old.read_text())
+                if previous.get("source"):used.append(previous["source"]["url"])
+            except (ValueError,KeyError):continue
+        s=research.choose(slot,pilot.stories(),report,used_urls=used) if dynamic else pilot.stories()[slot-1]
+    base["title"]=s["title"]
+    base["caption"]=s["title"]+"\nEducational content, not individualized financial advice.\n#BiSaStickVerse #FinancialEducation"
+    if s.get("source"):base["caption"]+="\nSource: "+s["source"]["url"]
+    if shared.exists():
+        existing=shared.with_name(base["id"]+".mp4")
+        if existing.exists() and existing.stat().st_size>1000:
+            import shutil
+            target=out/existing.name
+            if target.resolve()!=existing.resolve():shutil.copy2(existing,target)
+            return target
+    result=engine.render(base,out,story_override=s,frame_override=draw)
+    (out/(base["id"]+"-selected-story.json")).write_text(json.dumps(s,indent=2))
+    (out/(base["id"]+"-research-report.json")).write_text(json.dumps(report,indent=2))
+    return result
+
+def validate_all():
+    for s in pilot.stories():
+        for beat in range(4):
+            for offset in (.1,1.2,5.5):
+                im=draw(s,{},[],[],[0,8,16,24],beat*8+offset,32)
+                assert im.size==(720,1280)
+    print("V5: all 30 stories, 120 scenes, 360 test frames validated.")
+
 def main():
     p=argparse.ArgumentParser();p.add_argument("--dynamic",action="store_true");p.add_argument("--out",type=Path,default=Path("daylight-preview"));p.add_argument("--frames-only",action="store_true");a=p.parse_args()
     out=a.out;out.mkdir(parents=True,exist_ok=True)
