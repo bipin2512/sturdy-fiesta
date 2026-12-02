@@ -1,0 +1,49 @@
+{
+  "day": 2,
+  "title": "Payday vs. bills",
+  "beats": [
+    "Ever noticed how rich you feel on payday? Sam sees his salary arrive and starts planning a shopping spree.",
+    "Then rent knocks. The credit card follows. Suddenly his balance looks nothing like it did this morning. Sound familiar?",
+    "Bisa opens a budget. Essentials first, a realistic savings amount next, and spending with what remains. The plan can change when life changes.",
+    "Give every dirham a purpose before it disappears. Learn smarter. Think bigger. BiSaStickVerse."
+  ],
+  "cards": [
+    "PAYDAY!",
+    "RENT \u2022 BILLS \u2022 DEBT",
+    "PLAN BEFORE SPENDING"
+  ],
+  "tags": [
+    "[curious]",
+    "[dramatic]",
+    "[confident]",
+    "[inspiring]"
+  ],
+  "scenes": [
+    {
+      "actor": "Sam",
+      "gesture": "celebrate",
+      "prop": "wallet",
+      "partner": null
+    },
+    {
+      "actor": "Sam",
+      "gesture": "shock",
+      "prop": "wallet",
+      "partner": null
+    },
+    {
+      "actor": "Bisa",
+      "gesture": "explain",
+      "prop": "wallet",
+      "partner": "Sam"
+    },
+    {
+      "actor": "Bisa",
+      "gesture": "thumbs",
+      "prop": "wallet",
+      "partner": "Sam"
+    }
+  ],
+  "slot": 2,
+  "content_mode": "evergreen_fallback"
+}
