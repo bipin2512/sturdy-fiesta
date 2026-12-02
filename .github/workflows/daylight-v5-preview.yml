@@ -1,0 +1,54 @@
+name: BiSaStickVerse V5 Daylight Pilot
+on:
+  workflow_dispatch:
+    inputs:
+      dynamic:
+        description: Use V4 official-source research instead of Payday pilot
+        type: boolean
+        default: false
+      frames_only:
+        description: Check still frames without spending voice credits
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/daylight-v5-preview.yml'
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: |
+          pip install Pillow numpy requests
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - name: Validate daylight frames without API spend
+        run: |
+          python -m compileall -q instagram-automation/daylight
+          python instagram-automation/daylight/pilot.py --frames-only
+      - name: Generate one non-publishing pilot
+        if: inputs.frames_only != true
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          DYNAMIC: ${{ inputs.dynamic && 'true' || 'false' }}
+        run: |
+          if [ "$DYNAMIC" = true ]; then
+            python instagram-automation/daylight/pilot.py --dynamic
+          else
+            python instagram-automation/daylight/pilot.py
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: daylight-v5-preview
+          path: daylight-preview/
+          retention-days: 3
+          if-no-files-found: error
