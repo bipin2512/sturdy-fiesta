@@ -8,5 +8,9 @@
     "status": "uploaded",
     "privacy": "public",
     "video_id": "PJDOmNFvGKU"
+  },
+  "pro-03": {
+    "status": "pending",
+    "privacy": "public"
   }
 }
