@@ -38,9 +38,12 @@ jobs:
         run: |
           python -m py_compile instagram-automation/render.py instagram-automation/season.py instagram-automation/meta_graph.py
           python -c "import json; t=json.load(open('instagram-automation/episodes.json')); assert len(t)==30 and len({x['id'] for x in t})==30; assert all(len(x['storyboard'])==3 for x in t)"
+      - name: Validate all daylight scenes
+        run: python -c "import sys; sys.path.insert(0,'instagram-automation'); from daylight.pilot import validate_all; validate_all()"
       - name: Render or publish next episode via Facebook Graph
         run: python instagram-automation/season.py
         env:
+          BISA_DAYLIGHT_V5: 'true'
           BISA_PREMIUM_V2_APPROVED: ${{ vars.BISA_PREMIUM_V2_APPROVED }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
