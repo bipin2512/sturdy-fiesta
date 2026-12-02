@@ -40,6 +40,15 @@ def environment(kind):
     else:
         d.rounded_rectangle((86,695,635,815),radius=24,fill="#d4f5e4",outline="#96c6b4",width=3)
     return im
+@lru_cache(maxsize=1)
+def brand_logo():
+    path=Path(__file__).with_name("brand-logo.png")
+    if not path.is_file():
+        return None
+    with Image.open(path) as source:
+        logo=source.convert("RGBA")
+        logo.thumbnail((84,84),Image.Resampling.LANCZOS)
+        return logo
 def envelope(t,start,hold=.9):
     x=t-start
     return cast.ease(x/.35)*cast.ease((hold+.7-x)/.45) if 0<=x<=hold+.7 else 0
@@ -96,8 +105,14 @@ def draw(s,base,words,cues,bounds,t,duration):
     im=im.resize((nw,nh),Image.Resampling.BICUBIC).crop(((nw-720)//2,(nh-1280)//2,(nw-720)//2+720,(nh-1280)//2+1280))
     d=ImageDraw.Draw(im)
     d.rectangle((0,0,720,225),fill="#fffcf2")
-    label(d,"BISASTICKVERSE",360,48,25,GREEN)
-    label(d,s["title"].upper(),360,102,39)
+    logo=brand_logo()
+    if logo is not None:
+        # Fixed upper-right header, separate from the animated scene.
+        im.paste(logo,(664-logo.width,92),logo)
+    else:
+        # Preserve existing production until the original asset is uploaded.
+        label(d,"BISASTICKVERSE",360,48,25,GREEN)
+        label(d,s["title"].upper(),360,102,39)
     d.rounded_rectangle((50,940,670,1090),radius=22,fill="#ffffff",outline="#c8d8d9",width=2)
     cue=next((c for c in cues if c[0]<=t<=c[1]+.09),None)
     if cue:
@@ -111,7 +126,7 @@ def draw(s,base,words,cues,bounds,t,duration):
                 d.text((x,966+j*40),w[0],font=f,fill=GREEN if w[1]<=t<=w[2] else INK)
                 x+=d.textlength(w[0]+" ",font=f)
     if s.get("source_label"):label(d,s["source_label"],360,1105,18)
-    label(d,"@bisastickverse",360,1150,25,GREEN)
+    if logo is None: label(d,"@bisastickverse",360,1150,25,GREEN)
     d.rounded_rectangle((65,1190,655,1198),radius=4,fill="#cfdfdd")
     d.rounded_rectangle((65,1190,65+max(1,int(590*t/duration)),1198),radius=4,fill=GREEN)
     return im
@@ -140,13 +155,14 @@ def render(base,out,dynamic=True):
     base["title"]=s["title"]
     base["caption"]=s["title"]+"\nEducational content, not individualized financial advice.\n#BiSaStickVerse #FinancialEducation"
     if s.get("source"):base["caption"]+="\nSource: "+s["source"]["url"]
-    if shared.exists():
+    if shared.exists() and (brand_logo() is None or s.get("branding_version")=="daylight-logo-v1"):
         existing=shared.with_name(base["id"]+".mp4")
         if existing.exists() and existing.stat().st_size>1000:
             import shutil
             target=out/existing.name
             if target.resolve()!=existing.resolve():shutil.copy2(existing,target)
             return target
+    if brand_logo() is not None: s["branding_version"]="daylight-logo-v1"
     result=engine.render(base,out,story_override=s,frame_override=draw)
     (out/(base["id"]+"-selected-story.json")).write_text(json.dumps(s,indent=2))
     (out/(base["id"]+"-research-report.json")).write_text(json.dumps(report,indent=2))
