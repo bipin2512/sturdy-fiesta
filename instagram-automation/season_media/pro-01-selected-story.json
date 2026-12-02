@@ -1,0 +1,49 @@
+{
+  "day": 1,
+  "title": "Meet the Stickverse",
+  "beats": [
+    "Ever wish money came with an instruction manual? Bisa did too, until he met three very different friends.",
+    "Sam spends first and thinks later. Bipin explains the numbers, while Sana asks the questions we all have. Bisa brings their lessons back to everyday life.",
+    "Together they tackle bills, savings, business and investing without pretending money is magic. Each story gives you one idea to explore.",
+    "Ready for a smarter money journey? Learn smarter. Think bigger. BiSaStickVerse."
+  ],
+  "cards": [
+    "BISA + FRIENDS",
+    "MONEY STORIES",
+    "ONE LESSON AT A TIME"
+  ],
+  "tags": [
+    "[curious]",
+    "[dramatic]",
+    "[confident]",
+    "[inspiring]"
+  ],
+  "scenes": [
+    {
+      "actor": "Bisa",
+      "gesture": "walk",
+      "prop": "team",
+      "partner": "Sana"
+    },
+    {
+      "actor": "Sana",
+      "gesture": "celebrate",
+      "prop": "team",
+      "partner": "Bisa"
+    },
+    {
+      "actor": "Bipin",
+      "gesture": "point",
+      "prop": "team",
+      "partner": "Bisa"
+    },
+    {
+      "actor": "Sam",
+      "gesture": "wave",
+      "prop": "team",
+      "partner": null
+    }
+  ],
+  "slot": 1,
+  "content_mode": "evergreen_fallback"
+}
