@@ -172,9 +172,10 @@ def frame(s,base,words,cues,boundaries,t,duration):
     d.rounded_rectangle((65,1185,65+max(1,int(590*t/duration)),1194),radius=4,fill=GREEN)
     return im
 
-def render(base,out):
+def render(base,out,story_override=None,frame_override=None):
     out=Path(out);out.mkdir(parents=True,exist_ok=True)
-    s=story(base["day"]); stem=base["id"]
+    s=story_override if story_override is not None else story(base["day"]); stem=base["id"]
+    draw_frame=frame_override or frame
     with tempfile.TemporaryDirectory() as tmp:
         tmp=Path(tmp); mp3=tmp/"voice.mp3"; wav=tmp/"voice.wav"; music=tmp/"score.wav"
         a=synth(s,mp3); words=words_from_alignment(a); cues,bounds=make_cues(words,s)
@@ -201,14 +202,14 @@ def render(base,out):
         cmd=["ffmpeg","-v","error","-y","-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}","-r",str(FPS),"-i","-","-i",str(wav),"-i",str(music),"-filter_complex","[1:a]loudnorm=I=-16:TP=-2:LRA=7,apad[v];[v][2:a]amix=inputs=2:duration=longest:normalize=0,alimiter=limit=0.84[a]","-map","0:v","-map","[a]","-vf","scale=1080:1920:flags=lanczos","-t",str(duration),"-c:v","libx264","-preset","veryfast","-crf","20","-pix_fmt","yuv420p","-c:a","aac","-b:a","192k","-ar","48000","-movflags","+faststart",str(target)]
         proc=subprocess.Popen(cmd,stdin=subprocess.PIPE)
         try:
-            for i in range(round(duration*FPS)): proc.stdin.write(frame(s,base,words,cues,bounds,i/FPS,duration).tobytes())
+            for i in range(round(duration*FPS)): proc.stdin.write(draw_frame(s,base,words,cues,bounds,i/FPS,duration).tobytes())
         finally: proc.stdin.close()
         if proc.wait(): raise RuntimeError("FFmpeg render failed")
         def ts(sec):
             ms=round(sec*1000);return f"{ms//3600000:02}:{ms//60000%60:02}:{ms//1000%60:02},{ms%1000:03}"
         (out/(stem+".srt")).write_text("\n\n".join(f"{i+1}\n{ts(c[0])} --> {ts(c[1])}\n{c[2]}" for i,c in enumerate(cues))+"\n")
         (out/(stem+"-caption.txt")).write_text(base["caption"])
-        frame(s,base,words,cues,bounds,0,duration).save(out/(stem+"-cover.jpg"),quality=94)
+        draw_frame(s,base,words,cues,bounds,0,duration).save(out/(stem+"-cover.jpg"),quality=94)
         (out/(stem+"-report.json")).write_text(json.dumps({"day":s["day"],"duration":duration,"model":MODEL,"voice":VOICE,"aligned_words":len(words),"original_duration":original,"tempo":tempo,"music":"original procedural synthesis","preview":True},indent=2))
         return target
 
