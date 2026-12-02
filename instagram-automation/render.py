@@ -55,6 +55,9 @@ def frame(t,scene,phase=0,cover=False):
  return im
 def render(t,out):
  import os
+ if os.getenv('BISA_DAYLIGHT_V5','false') == 'true':
+  from daylight.pilot import render as daylight_render
+  return daylight_render(t,out,dynamic=True)
  if os.getenv('BISA_PREMIUM_V2_APPROVED','false') == 'true':
   from premium.engine import render as premium_render
   return premium_render(t,out)
