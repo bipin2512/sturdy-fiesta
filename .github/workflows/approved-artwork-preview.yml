@@ -1,0 +1,44 @@
+name: BiSaStickVerse Approved Artwork Preview
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install offline tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg python3-pil python3-numpy python3-opencv unzip curl
+          curl --fail --location --retry 3 https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.13.0/Rhubarb-Lip-Sync-1.13.0-Linux.zip -o /tmp/rhubarb.zip
+          unzip -q /tmp/rhubarb.zip -d /tmp/rhubarb
+      - name: Verify and extract approved kit
+        run: |
+          test -f instagram-automation/artwork-preview/BiSa_artwork_motion_kit.zip
+          unzip -q instagram-automation/artwork-preview/BiSa_artwork_motion_kit.zip -d /tmp/artwork
+          cd /tmp/artwork/BiSa_puppet_kit
+          for n in BISA SANA BIPIN SAM; do test -s "assets/$n.png"; done
+          test -s narration.wav
+          rm -f preview.mp4
+      - name: Generate actual audio cues and render
+        run: |
+          cd /tmp/artwork/BiSa_puppet_kit
+          RHUBARB="$(find /tmp/rhubarb -name rhubarb -type f -print -quit)"
+          chmod +x "$RHUBARB"
+          "$RHUBARB" -f json -o mouth-cues.json narration.wav
+          /usr/bin/python3 -c "import json; x=json.load(open('mouth-cues.json')); assert len(x['mouthCues'])>2"
+          /usr/bin/python3 render.py
+          ffprobe -v error -show_streams -show_format -of json preview.mp4 > verification.json
+          /usr/bin/python3 -c "import json; x=json.load(open('verification.json')); assert any(s['codec_type']=='audio' for s in x['streams']); assert any(s['codec_type']=='video' and s['width']==720 and s['height']==1280 for s in x['streams'])"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: approved-artwork-preview
+          path: |
+            /tmp/artwork/BiSa_puppet_kit/preview.mp4
+            /tmp/artwork/BiSa_puppet_kit/mouth-cues.json
+            /tmp/artwork/BiSa_puppet_kit/verification.json
+          if-no-files-found: error
+          retention-days: 7
