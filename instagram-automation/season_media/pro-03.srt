@@ -1,0 +1,71 @@
+1
+00:00:00,287 --> 00:00:01,915
+Imagine publishing an idea that
+
+2
+00:00:01,979 --> 00:00:04,493
+changes finance, then disappearing from
+
+3
+00:00:04,545 --> 00:00:06,776
+public view. That is the
+
+4
+00:00:06,831 --> 00:00:08,937
+mystery Bipin wants to explore.
+
+5
+00:00:09,482 --> 00:00:10,832
+In two thousand eight, someone
+
+6
+00:00:10,881 --> 00:00:12,895
+using the name Satoshi Nakamoto
+
+7
+00:00:12,961 --> 00:00:15,620
+published the Bitcoin proposal. The
+
+8
+00:00:15,675 --> 00:00:17,167
+network began operating in two
+
+9
+00:00:17,200 --> 00:00:17,903
+thousand nine.
+
+10
+00:00:18,776 --> 00:00:21,004
+Bitcoin lets participants transfer value
+
+11
+00:00:21,066 --> 00:00:22,845
+using a shared ledger rather
+
+12
+00:00:22,875 --> 00:00:24,393
+than a single central operator.
+
+13
+00:00:24,613 --> 00:00:27,264
+Its price can swing sharply,
+
+14
+00:00:27,320 --> 00:00:30,480
+and Satoshi's identity remains unconfirmed.
+
+15
+00:00:31,624 --> 00:00:34,261
+Technology is fascinating, but curiosity
+
+16
+00:00:34,384 --> 00:00:35,514
+is not a reason to
+
+17
+00:00:35,566 --> 00:00:38,607
+ignore risk. Learn smarter. Think
+
+18
+00:00:38,681 --> 00:00:39,270
+bigger.

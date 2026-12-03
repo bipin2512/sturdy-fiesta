@@ -1,0 +1,50 @@
+{
+  "day": 3,
+  "title": "The Bitcoin mystery",
+  "beats": [
+    "Imagine publishing an idea that changes finance, then disappearing from public view. That is the mystery Bipin wants to explore.",
+    "In two thousand eight, someone using the name Satoshi Nakamoto published the Bitcoin proposal. The network began operating in two thousand nine.",
+    "Bitcoin lets participants transfer value using a shared ledger rather than a single central operator. Its price can swing sharply, and Satoshi's identity remains unconfirmed.",
+    "Technology is fascinating, but curiosity is not a reason to ignore risk. Learn smarter. Think bigger."
+  ],
+  "cards": [
+    "2008 \u2022 WHITE PAPER",
+    "2009 \u2022 NETWORK",
+    "VOLATILITY IS REAL"
+  ],
+  "tags": [
+    "[curious]",
+    "[dramatic]",
+    "[confident]",
+    "[inspiring]"
+  ],
+  "scenes": [
+    {
+      "actor": "Sana",
+      "gesture": "think",
+      "prop": "timeline",
+      "partner": "Bisa"
+    },
+    {
+      "actor": "Bipin",
+      "gesture": "point",
+      "prop": "timeline",
+      "partner": "Bisa"
+    },
+    {
+      "actor": "Bipin",
+      "gesture": "explain",
+      "prop": "timeline",
+      "partner": "Bisa"
+    },
+    {
+      "actor": "Bisa",
+      "gesture": "wave",
+      "prop": "timeline",
+      "partner": null
+    }
+  ],
+  "slot": 3,
+  "content_mode": "evergreen_fallback",
+  "branding_version": "daylight-logo-v1"
+}
