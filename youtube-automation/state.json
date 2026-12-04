@@ -23,5 +23,9 @@
     "status": "uploaded",
     "privacy": "public",
     "video_id": "ArGqRAcW6iA"
+  },
+  "pro-06": {
+    "status": "pending",
+    "privacy": "public"
   }
 }
