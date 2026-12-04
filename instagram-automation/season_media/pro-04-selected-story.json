@@ -1,0 +1,50 @@
+{
+  "day": 4,
+  "title": "Emergency savings",
+  "beats": [
+    "Bisa is driving to work when his car makes a terrible noise. One repair bill suddenly threatens his entire monthly budget.",
+    "Without spare cash, he may have to borrow or delay something important. Bipin suggests creating a separate emergency savings pot.",
+    "Start with an amount that fits your income. Build it gradually and keep it accessible for genuine surprises, not ordinary shopping.",
+    "A buffer cannot prevent emergencies, but it can give you more choices. Learn smarter. Think bigger."
+  ],
+  "cards": [
+    "UNEXPECTED REPAIR",
+    "CASH BUFFER",
+    "BUILD GRADUALLY"
+  ],
+  "tags": [
+    "[curious]",
+    "[dramatic]",
+    "[confident]",
+    "[inspiring]"
+  ],
+  "scenes": [
+    {
+      "actor": "Sam",
+      "gesture": "shock",
+      "prop": "repair",
+      "partner": "Bisa"
+    },
+    {
+      "actor": "Bisa",
+      "gesture": "think",
+      "prop": "repair",
+      "partner": "Sana"
+    },
+    {
+      "actor": "Bisa",
+      "gesture": "explain",
+      "prop": "repair",
+      "partner": "Sana"
+    },
+    {
+      "actor": "Bisa",
+      "gesture": "thumbs",
+      "prop": "repair",
+      "partner": null
+    }
+  ],
+  "slot": 4,
+  "content_mode": "evergreen",
+  "branding_version": "daylight-logo-v1"
+}
