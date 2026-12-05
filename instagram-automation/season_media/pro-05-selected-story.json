@@ -1,0 +1,50 @@
+{
+  "day": 5,
+  "title": "Subscription monster",
+  "beats": [
+    "Sam thinks one tiny subscription cannot hurt. Then another arrives, and another, until his bank statement looks like a shopping list.",
+    "Imagine five subscriptions costing twenty dirhams each. That is one hundred every month, or twelve hundred over a year, before any price increases.",
+    "He checks which services he actually uses, cancels the unnecessary ones, and puts reminders before renewal dates. Small charges deserve attention too.",
+    "What recurring payment would you review today? Learn smarter. Think bigger."
+  ],
+  "cards": [
+    "5 \u00d7 AED 20",
+    "AED 100 / MONTH",
+    "REVIEW RENEWALS"
+  ],
+  "tags": [
+    "[curious]",
+    "[dramatic]",
+    "[confident]",
+    "[inspiring]"
+  ],
+  "scenes": [
+    {
+      "actor": "Sam",
+      "gesture": "tap",
+      "prop": "phone",
+      "partner": "Bisa"
+    },
+    {
+      "actor": "Sam",
+      "gesture": "shock",
+      "prop": "phone",
+      "partner": "Bisa"
+    },
+    {
+      "actor": "Sana",
+      "gesture": "count",
+      "prop": "phone",
+      "partner": "Bisa"
+    },
+    {
+      "actor": "Bisa",
+      "gesture": "thumbs",
+      "prop": "phone",
+      "partner": null
+    }
+  ],
+  "slot": 5,
+  "content_mode": "evergreen_fallback",
+  "branding_version": "daylight-logo-v1"
+}
