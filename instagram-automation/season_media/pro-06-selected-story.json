@@ -1,0 +1,50 @@
+{
+  "day": 6,
+  "title": "Inflation explained",
+  "beats": [
+    "Bisa takes the same fifty dirhams to the supermarket, but this time his shopping basket looks surprisingly empty.",
+    "Bipin explains inflation: when the general level of prices rises, the same amount of money buys less. Individual prices can move differently.",
+    "Imagine groceries that cost fifty last year now cost fifty five. Your money has not disappeared, but its purchasing power for those groceries has fallen.",
+    "Understanding prices helps you plan a realistic budget. Learn smarter. Think bigger."
+  ],
+  "cards": [
+    "AED 50 \u2192 55",
+    "LESS PURCHASING POWER",
+    "UPDATE YOUR BUDGET"
+  ],
+  "tags": [
+    "[curious]",
+    "[dramatic]",
+    "[confident]",
+    "[inspiring]"
+  ],
+  "scenes": [
+    {
+      "actor": "Sana",
+      "gesture": "think",
+      "prop": "basket",
+      "partner": "Bisa"
+    },
+    {
+      "actor": "Bipin",
+      "gesture": "point",
+      "prop": "basket",
+      "partner": "Bisa"
+    },
+    {
+      "actor": "Bipin",
+      "gesture": "count",
+      "prop": "basket",
+      "partner": "Bisa"
+    },
+    {
+      "actor": "Bisa",
+      "gesture": "thumbs",
+      "prop": "basket",
+      "partner": null
+    }
+  ],
+  "slot": 6,
+  "content_mode": "evergreen_fallback",
+  "branding_version": "daylight-logo-v1"
+}
