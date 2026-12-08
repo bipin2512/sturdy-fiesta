@@ -1,0 +1,50 @@
+{
+  "day": 7,
+  "title": "Gold versus Bitcoin",
+  "beats": [
+    "Bipin puts a gold bar and a Bitcoin symbol on opposite sides of a scale. Which one is the better store of value?",
+    "Gold has a long physical history. Bitcoin is a digital asset with a much shorter track record. Both can gain or lose value.",
+    "Their markets, custody requirements and risks differ. A price chart alone cannot tell you which asset fits a person's goals, finances or tolerance for losses.",
+    "Compare the risks, not just the excitement. Learn smarter. Think bigger."
+  ],
+  "cards": [
+    "GOLD VS BITCOIN",
+    "DIFFERENT RISKS",
+    "NO GUARANTEED RETURNS"
+  ],
+  "tags": [
+    "[curious]",
+    "[dramatic]",
+    "[confident]",
+    "[inspiring]"
+  ],
+  "scenes": [
+    {
+      "actor": "Bisa",
+      "gesture": "point",
+      "prop": "scale",
+      "partner": "Sana"
+    },
+    {
+      "actor": "Bipin",
+      "gesture": "compare",
+      "prop": "scale",
+      "partner": "Bisa"
+    },
+    {
+      "actor": "Bipin",
+      "gesture": "explain",
+      "prop": "scale",
+      "partner": "Bisa"
+    },
+    {
+      "actor": "Bisa",
+      "gesture": "wave",
+      "prop": "scale",
+      "partner": null
+    }
+  ],
+  "slot": 7,
+  "content_mode": "evergreen",
+  "branding_version": "daylight-logo-v1"
+}
