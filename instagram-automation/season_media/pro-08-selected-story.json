@@ -1,0 +1,50 @@
+{
+  "day": 8,
+  "title": "The impulse purchase",
+  "beats": [
+    "Sam sees a shiny new gadget with a countdown timer. His finger is already hovering over the buy button.",
+    "But he remembers that yesterday he did not even want this thing. The deadline makes the decision feel urgent, even though the purchase is optional.",
+    "He closes the app, checks his budget and waits a day. If he still wants it and can afford it, he can decide with a clearer head.",
+    "A pause can be more powerful than a discount. Learn smarter. Think bigger."
+  ],
+  "cards": [
+    "BUY NOW?",
+    "WAIT A DAY",
+    "CHECK YOUR BUDGET"
+  ],
+  "tags": [
+    "[curious]",
+    "[dramatic]",
+    "[confident]",
+    "[inspiring]"
+  ],
+  "scenes": [
+    {
+      "actor": "Sam",
+      "gesture": "tap",
+      "prop": "phone",
+      "partner": "Bisa"
+    },
+    {
+      "actor": "Sam",
+      "gesture": "shock",
+      "prop": "phone",
+      "partner": "Bisa"
+    },
+    {
+      "actor": "Sana",
+      "gesture": "stop",
+      "prop": "phone",
+      "partner": "Bisa"
+    },
+    {
+      "actor": "Bisa",
+      "gesture": "thumbs",
+      "prop": "phone",
+      "partner": null
+    }
+  ],
+  "slot": 8,
+  "content_mode": "evergreen_fallback",
+  "branding_version": "daylight-logo-v1"
+}
