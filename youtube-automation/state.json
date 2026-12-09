@@ -48,5 +48,9 @@
     "status": "uploaded",
     "privacy": "public",
     "video_id": "ylrm3RmJuQA"
+  },
+  "pro-11": {
+    "status": "pending",
+    "privacy": "public"
   }
 }
