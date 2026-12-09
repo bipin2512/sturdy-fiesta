@@ -26,5 +26,9 @@
   "pro-07": {
     "status": "published",
     "media_id": "18115876457229543"
+  },
+  "pro-08": {
+    "status": "pending_publish",
+    "container": "17938051626185557"
   }
 }
