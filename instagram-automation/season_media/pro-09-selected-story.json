@@ -1,0 +1,50 @@
+{
+  "day": 9,
+  "title": "Compound interest",
+  "beats": [
+    "Bipin rolls a tiny snowball down a hill. As it grows, Bisa realizes why time can matter so much in finance.",
+    "Suppose one hundred earns ten percent in a year. That becomes one hundred ten. If the same return happens again, it becomes one hundred twenty one.",
+    "The extra growth comes from earning on previous gains too. This is a simplified illustration, not a promise of returns. Actual investments fluctuate and fees matter.",
+    "Understand compounding before chasing quick profits. Learn smarter. Think bigger."
+  ],
+  "cards": [
+    "100 \u2192 110",
+    "110 \u2192 121",
+    "TIME + COMPOUNDING"
+  ],
+  "tags": [
+    "[curious]",
+    "[dramatic]",
+    "[confident]",
+    "[inspiring]"
+  ],
+  "scenes": [
+    {
+      "actor": "Bipin",
+      "gesture": "walk",
+      "prop": "growth",
+      "partner": "Bisa"
+    },
+    {
+      "actor": "Bisa",
+      "gesture": "count",
+      "prop": "growth",
+      "partner": "Sana"
+    },
+    {
+      "actor": "Bipin",
+      "gesture": "explain",
+      "prop": "growth",
+      "partner": "Bisa"
+    },
+    {
+      "actor": "Bisa",
+      "gesture": "wave",
+      "prop": "growth",
+      "partner": null
+    }
+  ],
+  "slot": 9,
+  "content_mode": "evergreen_fallback",
+  "branding_version": "daylight-logo-v1"
+}
