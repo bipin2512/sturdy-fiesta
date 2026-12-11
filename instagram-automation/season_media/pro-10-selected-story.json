@@ -1,0 +1,50 @@
+{
+  "day": 10,
+  "title": "Revenue is not profit",
+  "beats": [
+    "Bisa sells lemonade and sees two hundred dirhams in his cash box. He thinks his business has made two hundred in profit.",
+    "Then he counts lemons, cups, ice and other expenses. Suppose those costs add up to one hundred twenty. His profit is only eighty.",
+    "Revenue measures sales earned. Profit is what remains after relevant expenses. A busy business can still struggle if its costs are too high.",
+    "Next time you see big sales numbers, ask about costs. Learn smarter. Think bigger."
+  ],
+  "cards": [
+    "REVENUE: 200",
+    "COSTS: 120",
+    "PROFIT: 80"
+  ],
+  "tags": [
+    "[curious]",
+    "[dramatic]",
+    "[confident]",
+    "[inspiring]"
+  ],
+  "scenes": [
+    {
+      "actor": "Bisa",
+      "gesture": "celebrate",
+      "prop": "calculator",
+      "partner": "Sana"
+    },
+    {
+      "actor": "Bisa",
+      "gesture": "count",
+      "prop": "calculator",
+      "partner": "Sana"
+    },
+    {
+      "actor": "Bipin",
+      "gesture": "explain",
+      "prop": "calculator",
+      "partner": "Bisa"
+    },
+    {
+      "actor": "Bisa",
+      "gesture": "thumbs",
+      "prop": "calculator",
+      "partner": null
+    }
+  ],
+  "slot": 10,
+  "content_mode": "evergreen",
+  "branding_version": "daylight-logo-v1"
+}
