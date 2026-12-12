@@ -1,0 +1,50 @@
+{
+  "day": 11,
+  "title": "Minimum payment trap",
+  "beats": [
+    "Sam opens his credit card statement and smiles. The minimum payment looks so small that he thinks the debt is under control.",
+    "Bipin points at the remaining balance. Depending on the card terms, interest can keep accumulating when the full balance is not paid.",
+    "Paying only the minimum can extend repayment and increase total interest. Check the interest rate, repayment illustration and what fits your essential expenses.",
+    "A small monthly payment does not always mean a small debt. Learn smarter. Think bigger."
+  ],
+  "cards": [
+    "MINIMUM PAYMENT",
+    "BALANCE + INTEREST",
+    "CHECK TOTAL COST"
+  ],
+  "tags": [
+    "[curious]",
+    "[dramatic]",
+    "[confident]",
+    "[inspiring]"
+  ],
+  "scenes": [
+    {
+      "actor": "Sam",
+      "gesture": "celebrate",
+      "prop": "debt",
+      "partner": "Bisa"
+    },
+    {
+      "actor": "Bipin",
+      "gesture": "shock",
+      "prop": "debt",
+      "partner": "Bisa"
+    },
+    {
+      "actor": "Bipin",
+      "gesture": "point",
+      "prop": "debt",
+      "partner": "Bisa"
+    },
+    {
+      "actor": "Bisa",
+      "gesture": "thumbs",
+      "prop": "debt",
+      "partner": null
+    }
+  ],
+  "slot": 11,
+  "content_mode": "evergreen_fallback",
+  "branding_version": "daylight-logo-v1"
+}
