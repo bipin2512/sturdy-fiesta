@@ -68,5 +68,9 @@
     "status": "uploaded",
     "privacy": "public",
     "video_id": "zNlmsgXBFNU"
+  },
+  "pro-15": {
+    "status": "pending",
+    "privacy": "public"
   }
 }
