@@ -1,0 +1,50 @@
+{
+  "day": 12,
+  "title": "Diversification",
+  "beats": [
+    "Bisa carries every egg he owns in one basket. One stumble, and suddenly his entire breakfast is at risk.",
+    "Bipin suggests several baskets. In investing, diversification means spreading exposure across different assets or investments rather than depending on one holding.",
+    "It can reduce concentration risk, but it cannot eliminate market losses. Holdings can fall together, and different funds may own many of the same assets.",
+    "Look beyond the number of investments to what you actually own. Learn smarter. Think bigger."
+  ],
+  "cards": [
+    "ONE BASKET",
+    "SPREAD EXPOSURE",
+    "RISK STILL EXISTS"
+  ],
+  "tags": [
+    "[curious]",
+    "[dramatic]",
+    "[confident]",
+    "[inspiring]"
+  ],
+  "scenes": [
+    {
+      "actor": "Sana",
+      "gesture": "shock",
+      "prop": "basket",
+      "partner": "Bisa"
+    },
+    {
+      "actor": "Bipin",
+      "gesture": "compare",
+      "prop": "basket",
+      "partner": "Bisa"
+    },
+    {
+      "actor": "Bipin",
+      "gesture": "explain",
+      "prop": "basket",
+      "partner": "Bisa"
+    },
+    {
+      "actor": "Bisa",
+      "gesture": "wave",
+      "prop": "basket",
+      "partner": null
+    }
+  ],
+  "slot": 12,
+  "content_mode": "evergreen_fallback",
+  "branding_version": "daylight-logo-v1"
+}
