@@ -1,7 +1,5 @@
 name: Bisastickverse - 30 day season
 on:
-  schedule:
-    - cron: '15 15 * * *'
   workflow_dispatch:
     inputs:
       day:
@@ -19,6 +17,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   season:
+    if: ${{ false }} # Paused by owner pending new content approval
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
