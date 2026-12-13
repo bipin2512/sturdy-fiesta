@@ -11,8 +11,6 @@ on:
         description: '0 = next unpublished episode'
         type: number
         default: 0
-  schedule:
-    - cron: '15 21 * * *'
 permissions:
   contents: write
 concurrency:
